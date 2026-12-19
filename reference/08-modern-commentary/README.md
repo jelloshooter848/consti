@@ -10,6 +10,7 @@ documents in this library before relying on them. The fact-check notes below do 
 | [The Ancient Invention That Solves Corruption](spectacles-sortition-2026.md) (Spectacles) | April 2026 | Sortition: filling public offices by lottery, as in Athens and in modern citizens' assemblies |
 | [Why Democracy Is Mathematically Impossible](veritasium-voting-methods-2024.md) (Veritasium) | August 27, 2024 | How the vote-counting method shapes outcomes: plurality voting, the spoiler effect and two-party lock-in (Duverger's law), ranked-choice, Borda, Condorcet, Arrow's impossibility theorem, approval voting |
 | [Gerrymandering](99pi-gerrymandering-2018.md) (99% Invisible, episode 299, featuring FiveThirtyEight's *The Gerrymandering Project*) | March 20, 2018 | No single fix; a look at how four States draw districts. Wisconsin (partisan maps), North Carolina (race and majority-minority districts), Arizona (an independent commission told to favor competitive districts), California (a citizens' commission built around communities of interest). It argues fair maps mean choosing among values that conflict. |
+| [The Democrats' 2027 Master Plan](aidan-hall-2027-agenda-2026.md) (Aidan Hall) | December 7, 2026 | A forecast of the legislative agenda after the 2026 midterms. It sorts proposals into bills the President might sign, bills he would veto, legally uncertain moves, and two possible constitutional amendments: overturning *Citizens United* and limiting pardons. A party-agenda video, not a neutral survey. |
 | [Why America Needs (Way) More Politicians](spectacles-house-size-2026.md) (Spectacles with Mr. Beat) | December 18, 2026 | Enlarging the House of Representatives beyond 435 seats |
 | [Why Seven Presidents is Better than One](spectacles-plural-executive-2026.md) (Spectacles) | May 16, 2026 | Switzerland's model: a seven-member executive shared among parties, proportional elections, and national referendums and initiatives |
 | [America Almost Had a Parliament](spectacles-parliament-2026.md) (Spectacles, *The America That Almost Was*, S1 E2) | August 7, 2026 | The Congress options the 1787 convention rejected: one chamber, a Senate apportioned by population, a congressional veto over State laws. It argues equal Senate votes break political equality. |
@@ -194,6 +195,60 @@ Hamilton defended the same clause in [Federalist No. 59](../06-ratification/fede
 through [No. 61](../06-ratification/federalist/61.md). The word itself comes from a framer:
 "gerrymander" was coined in 1812 for a Massachusetts State Senate map signed by Governor Elbridge
 Gerry, a delegate in 1787 who refused to sign the Constitution.
+
+### A current policy agenda: what belongs in a constitution?
+
+From *The Democrats' 2027 Master Plan* (Aidan Hall). Most of the video is about ordinary
+legislation, which a constitution doesn't need to contain. The test for this review is whether an
+idea changes the **structure** of government or a **right**, or whether it only shows that the
+current text is a barrier, so that the policy is out of reach without changing the text. The
+video is from one side's perspective. Several of these ideas have support across parties
+(the stock trading ban, the credit card cap, Flock limits, voter ID, money in politics, pardons),
+and the review should weigh each idea on its merits.
+
+**Ideas that would change the text, or that the current text blocks:**
+
+| Idea | Would touch | Why it's constitutional |
+|---|---|---|
+| Overturn *Citizens United*: allow limits on election spending by corporations, unions and other groups | A1.1, or a new clause | The Court found such limits violate the First Amendment, so only a change to the text can allow them. The video calls this one of two plausible amendments. |
+| Limit the pardon power: require approval by Congress or the Senate, exclude self-pardons or pardons of family, or bar pardons before conviction | II.2.1 | The power is in the text and Congress cannot limit it by law. See the 1787 debate below. |
+| Limit Supreme Court terms or set an age limit | III.1.1 ("during good Behaviour") | Judges hold office for life during good behavior, so an age limit set by statute, especially one applied to sitting justices, faces a serious constitutional challenge. A clean fix needs the text. See also the courts section above. |
+| Set the number of justices in the text | III.1.1 | The number (nine) is set by statute (1869), so ordinary law can "pack" the Court today. |
+| End the Senate filibuster, or write a voting threshold into the text | I.5.2 | The 60-vote rule is a Senate rule under I.5.2, not part of the Constitution. A rewrite could forbid supermajority rules for ordinary bills, or require them. |
+| Statehood for D.C. and Puerto Rico | IV.3.1, I.8.17, A23 | Congress can admit States by law (IV.3.1). But D.C. statehood also runs into the seat-of-government clause (I.8.17), and A23 would still give electoral votes to whatever remains of "the District." A rewrite could settle the status of D.C. and the territories, and their representation, directly. |
+| A wealth tax | I.2.3, I.9.4, A16 | Direct taxes must be apportioned among the States by population. A16 exempted income taxes only. Whether a wealth tax is "direct" is unsettled. A rewrite could define the taxing power plainly. |
+| National popular vote compact | I.10.3, II.1.2 | The compact may need Congress's consent under I.10.3. A rewrite could simply set the method of electing the President (see voting methods). |
+| Ban partisan gerrymandering, require commissions, ban mid-decade redraws | I.4.1 | See the redistricting section above. |
+| Voter ID, paired with free ID | I.2.1, I.4.1, A24.1 | Today voter qualifications are set by the States. A free-ID requirement ties to A24's ban on poll taxes. A rewrite could set a national right to vote and say what proof a State may demand. |
+| A stock trading ban for members of Congress, and the President and Cabinet | I.6.1, I.6.2, II.1.7, I.9.8 | Can be done by law. A rewrite could put ethics rules for officeholders into the text, beside the existing emoluments clauses. |
+| An independent anti-corruption bureau with subpoena power | II.1.1, II.2.2 | The President's power to remove officers limits how independent such a body can be under the current text. A rewrite could create independent oversight bodies directly. |
+| Privacy from mass surveillance (Flock cameras, data brokers) | A4.1, or a new clause | The text protects against "unreasonable searches and seizures" by government but names no general right to privacy. California and Montana (both 1972) put one in their State constitutions. |
+| Abortion rights or restrictions | A14.1, or a new clause | Since *Dobbs* (2022) the Constitution is read as silent. A rewrite could leave it silent, as now, or settle it either way. |
+| Health care, a clean environment, or other positive rights | New clause | The federal text lists no positive rights. Some State constitutions name a right to a clean environment (Pennsylvania, Montana, New York). |
+| Tariffs set by Congress only | I.8.1, I.8.3 | Congress holds the tariff power; Presidents act under powers delegated by statute. A rewrite could limit how far Congress can delegate. |
+
+**Ordinary legislation (no change to the text needed):** the credit card interest cap, zero
+student loan interest, right to repair, health care expansion, immigration reform, clean energy
+incentives, AI safety rules, and aid to Israel. The current Constitution already gives Congress
+these powers. Several State constitutions do contain policy of this kind (Arkansas caps interest
+rates in its constitution, for instance), but that makes a text longer and harder to keep
+current.
+
+**The 1787 pardon debate.** The convention considered most of today's pardon limits and turned
+them down:
+- **Senate consent.** Sherman moved that pardons need the Senate's consent. It failed 1 to 8
+  ([August 25](../05-convention/madisons-notes/0825.md)).
+- **Only after conviction.** Luther Martin moved to allow pardons "after conviction" only. He
+  withdrew it after Wilson said a pardon before trial may be needed to get an accomplice's
+  testimony ([August 27](../05-convention/madisons-notes/0827.md)).
+- **No pardons for treason.** Randolph moved to except treason: "The President may himself be
+  guilty. The Traytors may be his own instruments." It failed 2 to 8, with Connecticut divided
+  ([September 15](../05-convention/madisons-notes/0915.md)). Wilson's answer was that a guilty
+  President "can be impeached and prosecuted." Mason supported a role for the legislature; King
+  said a legislature was "utterly unfit for the purpose."
+
+Hamilton defends the pardon power, treason included, in
+[Federalist No. 74](../06-ratification/federalist/74.md).
 
 ## Fact-check notes
 
@@ -417,6 +472,30 @@ Checked against the primary sources in this library:
     tracked here.
   - **Not checked:** the Wisconsin details (the secret office, the deleted files, the 59-seat target),
     the quoted interviews, and FiveThirtyEight's definition of a competitive district.
+- ***The Democrats' 2027 Master Plan* (Aidan Hall, December 2026): mostly not checkable here.**
+  The video is dated after the latest events this library or my general knowledge covers, so its
+  claims about the 2026 midterms, polls, current bills and recent rulings aren't checked. Notes
+  on the parts that can be checked:
+  - **The income tax history is right.** In *Pollock v. Farmers' Loan & Trust Co.* (1895) the Court
+    struck down the 1894 income tax as an unapportioned direct tax, and A16 (1913) answered it. The
+    issue is more precise than "nowhere in the Constitution states Congress can tax wealth."
+    Congress has a broad taxing power (I.8.1). The question is whether a wealth tax is a "direct"
+    tax that must be apportioned by population (I.2.3, I.9.4). *Moore v. United States* (2024) left
+    that open.
+  - **The Compact Clause quote is accurate** (I.10.3). The courts haven't decided whether the
+    popular-vote compact needs Congress's consent.
+  - **"Pardons need Congress's approval in a lot of other countries"** is an overstatement. Many
+    countries require a minister to countersign or a board to advise, but few require approval by
+    the legislature. The 1787 convention rejected Senate consent (see above).
+  - **The pardons cited are correct.** Biden pardoned Hunter Biden in December 2024 and issued
+    pre-emptive pardons in January 2025, including to members of the January 6 committee such as
+    Adam Schiff. Trump pardoned or commuted the sentences of about 1,500 January 6 defendants on
+    January 20, 2025.
+  - **Population figures are right in substance:** D.C. (about 700,000) has more people than
+    Wyoming or Vermont, and Puerto Rico (about 3.2 million) more than Arkansas, Kansas or
+    Mississippi. Puerto Rico's 2024 non-binding vote favored statehood with about 58 percent.
+  - **"The first new amendments in three decades":** the last, A27, was ratified in 1992.
+  - ***Citizens United v. FEC* (2010)** is described correctly.
 - **Not checked here:** the other modern statistics (Congress's approval rating, seats per person in
   other countries, the Irish and French assemblies, India's expansion) and the sources listed in
   each video.
