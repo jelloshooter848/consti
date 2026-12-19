@@ -10,6 +10,7 @@ documents in this library before relying on them. The fact-check notes below do 
 | [The Ancient Invention That Solves Corruption](spectacles-sortition-2026.md) (Spectacles) | April 2026 | Sortition: filling public offices by lottery, as in Athens and in modern citizens' assemblies |
 | [Why America Needs (Way) More Politicians](spectacles-house-size-2026.md) (Spectacles with Mr. Beat) | December 18, 2026 | Enlarging the House of Representatives beyond 435 seats |
 | [Why Seven Presidents is Better than One](spectacles-plural-executive-2026.md) (Spectacles) | May 16, 2026 | Switzerland's model: a seven-member executive shared among parties, proportional elections, and national referendums and initiatives |
+| [America Almost Had a Parliament](spectacles-parliament-2026.md) (Spectacles, *The America That Almost Was*, S1 E2) | August 7, 2026 | The Congress options the 1787 convention rejected: one chamber, a Senate apportioned by population, a congressional veto over State laws. It argues equal Senate votes break political equality. |
 | [America Almost Had 3 Presidents](spectacles-three-presidents-2026.md) (Spectacles, *The America That Almost Was*, S1 E1) | July 3, 2026 | The presidency options the 1787 convention rejected: a plural executive, choice by Congress or by the people, other terms of office. It also argues for easier removal or early elections. |
 
 ## Ideas raised, by clause
@@ -79,6 +80,27 @@ for each is in Madison's notes.
 | An executive for life | Hamilton, [June 18](../05-convention/madisons-notes/0618.md) | II.1.1 |
 | No impeachment at all | C. Pinckney, [July 20](../05-convention/madisons-notes/0720.md). Mason, Gerry and Morris argued for it the same day, and impeachment was kept. | II.4.1, I.2.5, I.3.6, I.3.7 |
 | *Modern idea:* early elections or a recall when a President has lost public support, or an easier way for Congress to remove a manifestly unfit President | The video's own proposal | II.4.1, I.3.6, I.3.7, A25.4, A20 |
+
+### Congress: roads not taken in 1787
+
+From *America Almost Had a Parliament*. Each option was proposed at the convention; the record
+for each is in Madison's notes.
+
+| Option | Proposed by | Would touch |
+|---|---|---|
+| A one-chamber Congress with equal State votes, as under the Articles, given new powers to tax | Paterson's [New Jersey Plan](../05-convention/plans/new-jersey-plan.md), June 15. Sherman defended one chamber on [June 20](../05-convention/madisons-notes/0620.md). | I.1.1, all of I.3, I.7.1–I.7.3 |
+| A Senate apportioned by population, like the House | Madison ([May 30](../05-convention/madisons-notes/0530.md)); Wilson and Hamilton's motion of [June 11](../05-convention/madisons-notes/0611.md), which failed | I.3.1, A17.1, and V.1, which says no State may lose "its equal Suffrage in the Senate" without its consent |
+| Senators chosen by the House from people the State legislatures nominate | The [Virginia Plan](../05-convention/plans/virginia-plan.md) | I.3.1, A17 |
+| Senators chosen by State legislatures. Adopted, then replaced by direct election in 1913. | Dickinson, [June 7](../05-convention/madisons-notes/0607.md) | I.3.1, A17 |
+| Representatives chosen by State legislatures from candidates the people nominate | Gerry, [May 31](../05-convention/madisons-notes/0531.md) | I.2.1 |
+| A congressional veto over any State law ("to negative all laws passed by the several States") | The [Virginia Plan](../05-convention/plans/virginia-plan.md); Madison pressed for it through the summer | VI.2, or a new clause in I.8 |
+| Representation by free inhabitants only, or by wealth or tax contributions. Rejected for three-fifths, which A14.2 later replaced with whole persons. | Debated [July 11](../05-convention/madisons-notes/0711.md)–[13](../05-convention/madisons-notes/0713.md) | I.2.3, A14.2 |
+| *Modern idea:* political equality between citizens in both chambers. Equal-population districts are already required for both houses of State legislatures (*Reynolds v. Sims*, 1964). | The video's own argument | I.3.1, V.1 |
+
+**The entrenchment clause.** Under today's Article V (V.1), no amendment can take away a
+State's equal vote in the Senate without that State's consent. It is the one clause the
+ordinary amendment process can't change. A rewrite that changes Senate representation has to
+decide what to do with it.
 
 ## Fact-check notes
 
@@ -171,6 +193,38 @@ Checked against the primary sources in this library:
     against it (Yates and Lansing outvoted him).
   - **The Randolph quote is real, but from another note-taker.** "If a single executive, those
     remote from him would be neglected" comes from Robert Yates's notes, not Madison's.
+- ***America Almost Had a Parliament*: quotes accurate, one key date wrong.** These match
+  Madison's notes:
+  - Gouverneur Morris on "a supreme Legislative, Executive" ([May 30](../05-convention/madisons-notes/0530.md));
+  - Madison against equal suffrage (May 30);
+  - Gerry's "excess of democracy" and "levilling spirit," and Wilson's "federal pyramid"
+    ([May 31](../05-convention/madisons-notes/0531.md));
+  - Dickinson's Senate "as strong a likeness to the British House of Lords as possible"
+    ([June 7](../05-convention/madisons-notes/0607.md));
+  - Paterson's "hotchpot" and "never confederate," Brearley's "Virginia 16 votes, Georgia but 1,"
+    and Wilson's "150 of the former to balance 50 of the latter" ([June 9](../05-convention/madisons-notes/0609.md));
+  - Wilson and Hamilton's motion for the same rule in both branches ([June 11](../05-convention/madisons-notes/0611.md));
+  - Sherman's "unwise or unfaithful" ([June 20](../05-convention/madisons-notes/0620.md));
+  - Butler and Wilson on counting slaves ([July 11](../05-convention/madisons-notes/0711.md));
+  - Gouverneur Morris's "way open to their gaining a majority" ([July 13](../05-convention/madisons-notes/0713.md)).
+
+  The Virginia Plan's veto on State laws and the Articles' "sovereignty, freedom, and
+  independence" and nine-State rule also check out, and three-fifths did pass on
+  [July 12](../05-convention/madisons-notes/0712.md). Corrections:
+  - **The Great Compromise wasn't proposed by Connecticut on July 17.** Sherman of Connecticut
+    first proposed it on [June 11](../05-convention/madisons-notes/0611.md): numbers in the first
+    branch, one vote per State in the second. Ellsworth renewed it on
+    [June 29](../05-convention/madisons-notes/0629.md). A committee reported it on July 5, and the
+    convention adopted it on [July 16](../05-convention/madisons-notes/0716.md) by 5 States to 4,
+    with Massachusetts divided. The video says Connecticut proposed it on July 17.
+  - **Williamson didn't really praise three-fifths.** He said he concurred in neither extreme
+    "but approved of the ratio of 3/5" (July 11). That is milder than the video makes it.
+  - **Morris's majority remark cuts both ways.** He said it in alarm, and it led him to say he
+    would now "vote for ye. vicious principle of equality in the 2d. branch" to protect the
+    Northern States.
+  - **The opening quote is Federalist No. 51 again,** usually credited to Madison, not Hamilton.
+  - **One wording slip:** Gerry says "The people do not want virtue." The transcript renders it
+    "do not want to charge you."
 - **Not checked here:** the other modern statistics (Congress's approval rating, seats per person in
   other countries, the Irish and French assemblies, India's expansion) and the sources listed in
   each video.
