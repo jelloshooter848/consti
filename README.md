@@ -15,6 +15,10 @@ just because nobody thought to bring it up.
    the main body and drops superseded and spent text. It starts fresh with **zero
    amendments**.
 5. **Write a clean copy** once the review is done.
+6. **Explain and defend it.** After the draft is complete, write a series of essays in the
+   spirit of the Federalist Papers that explain the new text and argue for each change. The
+   series opens with the case for keeping the existing framework, because the current
+   Constitution is fundamentally sound. See [`essays/`](essays/README.md).
 
 ## Phases
 
@@ -24,6 +28,7 @@ just because nobody thought to bring it up.
 | 1b. Ideas: proposals, open questions, conflicts | [`ideas/`](ideas/README.md) | 🟡 Started |
 | 2. Line-by-line review (redline: removals, changes, additions, with reasons) | [`review/`](review/) | 🟡 Worksheets ready |
 | 3. Clean consolidated draft, no amendments | `draft/` | — |
+| 4. Explanatory essays, Federalist-style | [`essays/`](essays/README.md) | — (planned; begins after the draft) |
 
 ## Reference library
 
