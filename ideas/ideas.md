@@ -63,6 +63,8 @@ States**.
 
 ### EXE-4 🟡 Who controls the departments: the President, the Chief Administrator, or a split?
 
+Under discussion: see the [Q1 briefing](briefings/q1-departments.md).
+
 - **Your instinct (Conv. §8):** State, Treasury, Defense, Justice and Homeland Security stay
   under the President.
 - **Your concerns (Conv. §9):**

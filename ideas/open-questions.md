@@ -8,6 +8,8 @@ idea's status.
 
 ### Q1. Who runs the federal departments?
 
+Briefing: [`briefings/q1-departments.md`](briefings/q1-departments.md).
+
 This decides whether the split executive works at all (EXE-1, EXE-3, EXE-4). Options:
 1. **All departments under the Chief Administrator.** The President commands the military
    and sets foreign-policy goals, with guaranteed access to State and intelligence.
