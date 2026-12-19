@@ -124,6 +124,38 @@ courts. The President cannot rewrite or veto rules.
 - **Would change:** II.2.1.
 - **Depends on:** which executive office holds the pardon.
 
+### EXE-9 ⚪ A constructive vote of no confidence for the Chief Administrator
+
+Congress may remove the Chief Administrator only by electing a successor in the same vote
+(Germany, Article 67). The alternative is the Swiss model: a fixed term with no confidence
+votes.
+
+- **Source:** [lessons briefing](briefings/lessons-plural-executive.md), L3.
+- **Would change:** a new clause.
+
+### EXE-10 ⚪ The President cannot appoint or dismiss the Chief Administrator
+
+Make explicit that only Congress chooses and removes the Chief Administrator. This guards
+against the Weimar pattern.
+
+- **Source:** lessons briefing, L1.
+
+### EXE-11 ⚪ A joint executive council for matters that cross the line between the two executives
+
+The President and the Chief Administrator meet in a standing council for agencies that fall
+on both sides of the line, such as Treasury sanctions, border enforcement and FBI
+counter-intelligence. Its decision rule and what happens on deadlock still need deciding.
+
+- **Source:** lessons briefing, L6. Compare Morris's 1787 "Council of State" and Mason's
+  executive council.
+
+### WAR-3 ⚪ Emergencies cannot suspend Congress, elections or the courts
+
+An emergency declaration cannot be used to remove or replace the Chief Administrator, or to
+suspend Congress, elections or the courts.
+
+- **Source:** lessons briefing, L2 (Weimar's Article 48).
+
 ---
 
 ## 2. The Auditor-in-Chief (independent oversight)
