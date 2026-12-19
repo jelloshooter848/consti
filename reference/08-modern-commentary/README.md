@@ -9,6 +9,7 @@ documents in this library before relying on them. The fact-check notes below do 
 |---|---|---|
 | [The Ancient Invention That Solves Corruption](spectacles-sortition-2026.md) (Spectacles) | April 2026 | Sortition: filling public offices by lottery, as in Athens and in modern citizens' assemblies |
 | [Why Democracy Is Mathematically Impossible](veritasium-voting-methods-2024.md) (Veritasium) | August 27, 2024 | How the vote-counting method shapes outcomes: plurality voting, the spoiler effect and two-party lock-in (Duverger's law), ranked-choice, Borda, Condorcet, Arrow's impossibility theorem, approval voting |
+| [Gerrymandering](99pi-gerrymandering-2018.md) (99% Invisible, episode 299, featuring FiveThirtyEight's *The Gerrymandering Project*) | March 20, 2018 | No single fix; a look at how four States draw districts. Wisconsin (partisan maps), North Carolina (race and majority-minority districts), Arizona (an independent commission told to favor competitive districts), California (a citizens' commission built around communities of interest). It argues fair maps mean choosing among values that conflict. |
 | [Why America Needs (Way) More Politicians](spectacles-house-size-2026.md) (Spectacles with Mr. Beat) | December 18, 2026 | Enlarging the House of Representatives beyond 435 seats |
 | [Why Seven Presidents is Better than One](spectacles-plural-executive-2026.md) (Spectacles) | May 16, 2026 | Switzerland's model: a seven-member executive shared among parties, proportional elections, and national referendums and initiatives |
 | [America Almost Had a Parliament](spectacles-parliament-2026.md) (Spectacles, *The America That Almost Was*, S1 E2) | August 7, 2026 | The Congress options the 1787 convention rejected: one chamber, a Senate apportioned by population, a congressional veto over State laws. It argues equal Senate votes break political equality. |
@@ -154,6 +155,45 @@ Links to other files: Madison's argument for a large republic in
 [Federalist No. 10](../06-ratification/federalist/10.md) is an argument about how factions add up,
 which is what this video's mathematics is about. Sortition (first video above) avoids elections
 entirely.
+
+### Redistricting and gerrymandering
+
+From *Gerrymandering* (99% Invisible). **The Constitution says nothing about how districts are
+drawn.** It doesn't even require districts. Single-member House districts come from federal
+statute (1842, and again in 1967). The rule that districts hold equal numbers of people comes
+from court decisions: *Wesberry v. Sanders* (1964) read it into I.2.1, and *Reynolds v. Sims*
+(1964) read it into A14.1 for State legislatures. Who draws the lines is left to each State under
+I.4.1, which Congress may override. The racial limits come from A14.1, A15.1 and the Voting
+Rights Act of 1965.
+
+The episode names four values a map can serve, and shows that they pull against each other:
+1. fairness between the parties (seats in proportion to votes);
+2. fair representation of racial minorities;
+3. competitive elections;
+4. keeping communities whole.
+
+| Idea | Would touch |
+|---|---|
+| Take district-drawing away from legislators and give it to an independent commission. Arizona's has 2 Democrats, 2 Republicans and an independent chair. California's has 14 citizens: 5 Democrats, 5 Republicans and 4 others. | I.4.1 (which today names the State "Legislature"), or a new clause |
+| Write ranked criteria for maps into the text: equal population, then contiguity, compactness, respect for county and city lines, communities of interest, competitiveness, or partisan fairness | I.2.3, I.4.1, or a new clause |
+| Ban maps drawn to favor a party or protect incumbents, and give courts a standard to enforce it by, such as a measure of wasted votes | New clause; III.2.1 (it would make these claims cases courts can hear) |
+| Write equal population per district into the text instead of leaving it to case law | I.2.1, I.2.3, A14.2 |
+| Protect minority voting strength in the text itself, instead of leaving it to the Voting Rights Act | A14.1, A15.1, A15.2 |
+| Require maps to be drawn in public, with the data and drafts made public (the Wisconsin maps were drawn in a private office under secrecy agreements) | New clause |
+| Have an algorithm draw maps. The episode notes that someone still has to choose what the algorithm optimizes. | New clause, or left to law |
+| Avoid districts altogether: proportional representation or multi-member districts (see the voting-methods and Swiss sections above), or a bigger House with smaller districts (see House size) | I.2.1, I.2.3, I.4.1 |
+| Limit redistricting to once after each census, and forbid redrawing mid-decade | I.2.3, or a new clause |
+
+**The framers saw this coming.** On [August 9, 1787](../05-convention/madisons-notes/0809.md),
+Pinckney and Rutledge moved to strike Congress's power to override State election rules (now
+I.4.1). Madison defended that power by listing exactly the choices that make up districting:
+whether voters "should be divided into districts or all meet at one place," and so on. He warned
+that "Whenever the State Legislatures had a favorite measure to carry, they would take care so to
+mould their regulations as to favor the candidates they wished to succeed." The motion failed.
+Hamilton defended the same clause in [Federalist No. 59](../06-ratification/federalist/59.md)
+through [No. 61](../06-ratification/federalist/61.md). The word itself comes from a framer:
+"gerrymander" was coined in 1812 for a Massachusetts State Senate map signed by Governor Elbridge
+Gerry, a delegate in 1787 who refused to sign the Constitution.
 
 ## Fact-check notes
 
@@ -340,6 +380,43 @@ Checked against the primary sources in this library:
     presidential elections since 2020.
   - **Not checked:** the claim that approval voting raises turnout and reduces negative
     campaigning, the papal-election history, and the British Parliament figures.
+- ***Gerrymandering* (99% Invisible, 2018): accurate when it aired; much has changed since.** No
+  document in this library covers these events, so this check is from general record. Names that
+  the captions garble: Galen Druke (the host), Peter Earle, Keith Gaddie, Colleen Mathis, Frank
+  Antenori, Gabby Giffords, Kathay Feng and Carole Migden. Also Justice Brandeis, whose
+  "laboratory" line is from *New State Ice Co. v. Liebmann* (1932). Notes:
+  - **The Wisconsin case didn't decide the question.** *Gill v. Whitford* came down in June 2018,
+    after the episode. The Court sent it back on standing (whether these plaintiffs could sue)
+    without ruling on partisan gerrymandering. In *Rucho v. Common Cause* (2019) it then held that
+    partisan gerrymandering claims are political questions that federal courts can't decide. So
+    today only State courts, State constitutions, Congress, or a constitutional change can reach
+    it. That makes it a live question for this rewrite.
+  - **Commissions and I.4.1.** In *Arizona State Legislature v. Arizona Independent Redistricting
+    Commission* (2015) the Court held that "Legislature" in I.4.1 can include the people acting by
+    initiative, so a voter-created commission may draw congressional maps. The vote was 5 to 4. In
+    *Moore v. Harper* (2023) it rejected the "independent state legislature" theory, under which
+    State courts couldn't review a legislature's congressional maps. Both turn on the wording of
+    I.4.1.
+  - **Arizona's commission was created in 2000, not 2011.** Voters approved it in 2000
+    (Proposition 106), and it first drew maps in 2001. The episode gets this right later; 2011 was
+    its second round.
+  - **Mathis wasn't impeached.** In November 2011 Governor Brewer removed her, with the consent of
+    the State Senate. The Arizona Supreme Court reinstated her within weeks.
+  - **California's commission came from two initiatives:** Proposition 11 (2008) for State
+    legislative maps and Proposition 20 (2010) for congressional maps. Its first maps were drawn in
+    2011. The figure of 265 House races from 2002 to 2010 fits 53 districts over five elections.
+  - **North Carolina:** Eva Clayton and Mel Watt, elected in 1992, were the State's first Black
+    members of Congress since George White left in 1901. That fits the episode's "100-year gap."
+    Later cases are *Shaw v. Reno* (1993) and *Cooper v. Harris* (2017).
+  - **Since the episode:** in 2025 Texas redrew its congressional map in the middle of the decade
+    at the President's urging. California voters answered that November by approving temporary
+    legislature-drawn congressional maps, setting their commission's maps aside through 2030. That
+    weakens the episode's closing picture of California, and it shows any commission rule can be
+    undone if it is set by State law rather than the federal text. Court cases on the Voting Rights
+    Act and majority-minority districts were also still moving in 2025 and 2026, and are not
+    tracked here.
+  - **Not checked:** the Wisconsin details (the secret office, the deleted files, the 59-seat target),
+    the quoted interviews, and FiveThirtyEight's definition of a competitive district.
 - **Not checked here:** the other modern statistics (Congress's approval rating, seats per person in
   other countries, the Irish and French assemblies, India's expansion) and the sources listed in
   each video.
