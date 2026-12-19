@@ -21,7 +21,7 @@ just because nobody thought to bring it up.
 | Phase | Folder | Status |
 |---|---|---|
 | 1. Current text, clause-numbered | [`current/`](current/) | ✅ Done |
-| 2. Line-by-line review (redline: removals, changes, additions, with reasons) | `review/` | ⏳ Next |
+| 2. Line-by-line review (redline: removals, changes, additions, with reasons) | [`review/`](review/) | 🟡 Worksheets ready |
 | 3. Clean consolidated draft, no amendments | `draft/` | — |
 
 ## Clause IDs
@@ -63,6 +63,31 @@ date there are still 27 ratified amendments.
 The raw pages are saved in [`source/archives.gov/`](source/archives.gov/).
 `python3 scripts/build_current.py` rebuilds `current/` from them. Spelling and
 punctuation follow the 1787 parchment (for example "chuse" and "defence").
+
+## Review worksheets (Phase 2)
+
+[`review/`](review/) has one worksheet per article, plus one for the Preamble and one for
+the amendments:
+
+| File | Covers | Clauses |
+|---|---|---|
+| `00-preamble.md` | Preamble | 1 |
+| `01-article-i.md` | Legislative Branch | 53 |
+| `02-article-ii.md` | Executive Branch | 13 |
+| `03-article-iii.md` | Judicial Branch | 6 |
+| `04-article-iv.md` | The States | 7 |
+| `05-article-v.md` | Amending the Constitution | 1 |
+| `06-article-vi.md` | Debts, Supremacy, Oaths | 3 |
+| `07-article-vii.md` | Ratification | 1 |
+| `08-amendments.md` | Amendments I–XXVII | 53 |
+
+Each clause gets a **Decision** (Keep, Change, Remove or Move), **Proposed text** and
+**Reasoning**. New clauses go under **Additions** at the end of each file. Each article
+worksheet lists the amendments that touch it. In the amendments worksheet, each decision
+also names the clause it **goes to** in the new body.
+
+Every worksheet starts with `_pending_` decisions. `python3 scripts/build_review.py`
+created them and will not overwrite an existing worksheet unless given `--force`.
 
 ## Notes for Phase 2
 
