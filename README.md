@@ -38,7 +38,7 @@ clause was meant to do before we change it:
 - **Ratification:** all 85 Federalist Papers, an Anti-Federalist selection (Brutus, Federal
   Farmer, Mason, the Pennsylvania minority and others), all 13 State ratifications
 - **Bill of Rights:** the twelve amendments Congress proposed in 1789
-- **Modern commentary:** present-day reform arguments (sortition, House size, a plural executive, the presidency and Congress options rejected in 1787), with fact-check notes
+- **Modern commentary:** present-day reform arguments (sortition, House size, a plural executive, and the presidency, Congress and court options rejected in 1787), with fact-check notes
 
 Where it helps, a document's header names the clauses it bears on, using the IDs below.
 

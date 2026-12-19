@@ -11,6 +11,7 @@ documents in this library before relying on them. The fact-check notes below do 
 | [Why America Needs (Way) More Politicians](spectacles-house-size-2026.md) (Spectacles with Mr. Beat) | December 18, 2026 | Enlarging the House of Representatives beyond 435 seats |
 | [Why Seven Presidents is Better than One](spectacles-plural-executive-2026.md) (Spectacles) | May 16, 2026 | Switzerland's model: a seven-member executive shared among parties, proportional elections, and national referendums and initiatives |
 | [America Almost Had a Parliament](spectacles-parliament-2026.md) (Spectacles, *The America That Almost Was*, S1 E2) | August 7, 2026 | The Congress options the 1787 convention rejected: one chamber, a Senate apportioned by population, a congressional veto over State laws. It argues equal Senate votes break political equality. |
+| [The Supreme Court Was an Accident](spectacles-supreme-court-2026.md) (Spectacles, *The America That Almost Was*, S1 E3) | September 11, 2026 | The convention gave the courts little thought: judicial review, the number of justices and judges' terms were never settled. The text should spell these out. |
 | [America Almost Had 3 Presidents](spectacles-three-presidents-2026.md) (Spectacles, *The America That Almost Was*, S1 E1) | July 3, 2026 | The presidency options the 1787 convention rejected: a plural executive, choice by Congress or by the people, other terms of office. It also argues for easier removal or early elections. |
 
 ## Ideas raised, by clause
@@ -101,6 +102,30 @@ for each is in Madison's notes.
 State's equal vote in the Senate without that State's consent. It is the one clause the
 ordinary amendment process can't change. A rewrite that changes Senate representation has to
 decide what to do with it.
+
+### The courts: roads not taken in 1787
+
+From *The Supreme Court Was an Accident*. Each option was proposed at the convention; the record
+for each is in Madison's notes.
+
+| Option | Proposed by | Would touch |
+|---|---|---|
+| No federal lower courts; State courts hear federal cases first | Rutledge, [June 5](../05-convention/madisons-notes/0605.md). It **passed**. The [New Jersey Plan](../05-convention/plans/new-jersey-plan.md) also had a single supreme tribunal. | III.1.1, I.8.9 |
+| Let Congress decide whether to create lower courts. This is the compromise in today's text. | Wilson and Madison, June 5. It passed 8 to 2. | III.1.1, I.8.9 |
+| Judges appointed by the whole Congress | The [Virginia Plan](../05-convention/plans/virginia-plan.md) | II.2.2 |
+| Judges appointed by the Senate alone. The convention's choice from June 13 until September. | Madison, [June 13](../05-convention/madisons-notes/0613.md); defended by Sherman and Randolph on July 18 and reaffirmed [July 21](../05-convention/madisons-notes/0721.md) | II.2.2 |
+| Judges appointed by the President alone | Wilson, June 5 and [July 18](../05-convention/madisons-notes/0718.md). Also the New Jersey Plan. | II.2.2 |
+| President nominates, Senate confirms. Adopted at the end. | Gorham, [July 18](../05-convention/madisons-notes/0718.md), where it failed on a tie; then the committee report of [September 4](../05-convention/madisons-notes/0904.md) | II.2.2 |
+| President appoints with the agreement of at least a third of the Senate | Madison, July 18 | II.2.2 |
+| Lawyers nominate judges (Franklin's "Scotch mode"). Many countries now give judicial commissions or bar bodies a role. | Franklin, [June 5](../05-convention/madisons-notes/0605.md), half in jest | II.2.2 |
+| A Council of Revision: judges join the President in vetoing bills | The Virginia Plan; Madison and Wilson, [June 6](../05-convention/madisons-notes/0606.md) and [July 21](../05-convention/madisons-notes/0721.md). Rejected each time. | I.7.2, I.7.3 |
+| Judges removable by the President when both houses of Congress ask (removal "by address") | Dickinson, [August 27](../05-convention/madisons-notes/0827.md). Rejected 1 State to 7. | III.1.1, II.4.1 |
+| *Modern ideas:* write judicial review and its limits into the text; fix the number of justices; replace life tenure with fixed terms; give a better way to deal with judges who are corrupt or no longer able to serve | The video's own proposals | III.1.1, III.2.1, VI.2, II.4.1 |
+
+**What the text says today.** III.1.1 creates "one supreme Court" and leaves lower courts,
+and the number of justices, to Congress. Judges serve "during good Behaviour." Nothing in the
+text grants the power to strike down laws in so many words. It rests on III.2.1 ("all Cases …
+arising under this Constitution"), VI.2 (supremacy), and *Marbury v. Madison* (1803).
 
 ## Fact-check notes
 
@@ -225,6 +250,48 @@ Checked against the primary sources in this library:
   - **The opening quote is Federalist No. 51 again,** usually credited to Madison, not Hamilton.
   - **One wording slip:** Gerry says "The people do not want virtue." The transcript renders it
     "do not want to charge you."
+- ***The Supreme Court Was an Accident*: several key claims wrong.** These quotes match Madison's
+  notes:
+  - the [Virginia Plan](../05-convention/plans/virginia-plan.md)'s "one or more supreme tribunals"
+    and its Council of Revision;
+  - Rutledge's "unnecessary encroachment," Madison's "most oppressive degree," Wilson's
+    "intrigue, partiality, and concealment," and Franklin's "Scotch mode"
+    ([June 5](../05-convention/madisons-notes/0605.md));
+  - Gerry's "a power of deciding on their Constitutionality" ([June 4](../05-convention/madisons-notes/0604.md));
+  - Madison's "double the advantage" and Dickinson's "improper mixture of powers"
+    ([June 6](../05-convention/madisons-notes/0606.md));
+  - Johnson's insertion of "this Constitution and the," Madison's "going too far," and "constructively
+    limited to cases of a Judiciary nature" ([August 27](../05-convention/madisons-notes/0827.md)).
+
+  Corrections:
+  - **Lower courts: Rutledge won the vote, not Madison.** Rutledge's motion to strike the lower
+    courts passed on June 5, by 5 States to 4 with 2 divided. What followed was the Wilson–Madison
+    compromise: let Congress decide whether to create lower courts. That passed 8 to 2. So the
+    Constitution doesn't require lower courts at all. III.1.1 leaves them to Congress ("such
+    inferior Courts as the Congress may from time to time ordain").
+  - **Gorham's appointment method was not adopted on July 18.** His motion for appointment by the
+    executive with the Senate's advice and consent failed that day on a 4–4 tie. The convention
+    kept appointment by the Senate alone ([July 21](../05-convention/madisons-notes/0721.md)). It
+    switched to nomination by the President and confirmation by the Senate only after the committee
+    report of September 4.
+  - **The Articles didn't have one court for "kidnapping on the high seas."** Article IX let
+    Congress set up courts for "piracies and felonies committed on the high seas" and a court of
+    appeals for captures, which were prize cases
+    ([Articles](../03-confederation/articles-of-confederation.md)). Congress itself settled
+    disputes between States.
+  - **Removal of judges was debated, briefly.** The video says the delegates "started and ended
+    with good behavior." Dickinson moved to let the President remove judges when both houses asked,
+    and it failed 1 to 7 on August 27. It's true there was no debate on the number of justices or on
+    fixed terms.
+  - ***Marbury v. Madison* is misdescribed.** From general record, not documents here: William
+    Marbury was a newly appointed justice of the peace for the District of Columbia whose commission
+    was never delivered. He wasn't "a federal judge" suing for "wrongful firing." The law struck
+    down was section 13 of the Judiciary Act of 1789. Courts had questioned the validity of laws
+    before, as Gerry noted on June 4 that State judges had done, but *Marbury* was the Supreme
+    Court's first decision voiding an act of Congress.
+  - **Gerry as "the fiercest opponent of democracy" is opinion.** Gerry later refused to sign the
+    Constitution, partly because it had no bill of rights.
+  - **Federalist No. 51** is again credited to Hamilton; it's usually credited to Madison.
 - **Not checked here:** the other modern statistics (Congress's approval rating, seats per person in
   other countries, the Irish and French assemblies, India's expansion) and the sources listed in
   each video.
