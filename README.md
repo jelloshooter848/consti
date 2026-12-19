@@ -24,6 +24,23 @@ just because nobody thought to bring it up.
 | 2. Line-by-line review (redline: removals, changes, additions, with reasons) | [`review/`](review/) | 🟡 Worksheets ready |
 | 3. Clean consolidated draft, no amendments | `draft/` | — |
 
+## Reference library
+
+[`reference/`](reference/README.md) holds about 250 founding-era documents for checking what a
+clause was meant to do before we change it:
+
+- **Precursors:** Magna Carta, English Bill of Rights, Virginia Declaration of Rights and others
+- **Independence:** Declaration of Independence and the resolutions that led to it
+- **Confederation:** Articles of Confederation, Northwest Ordinance, the call for the convention
+- **State constitutions, 1776–1786**
+- **Federal Convention:** the Virginia, New Jersey, Pinckney and Hamilton plans, Madison's notes for
+  all 88 days, other delegates' notes, the Committee of Style draft
+- **Ratification:** all 85 Federalist Papers, an Anti-Federalist selection (Brutus, Federal
+  Farmer, Mason, the Pennsylvania minority and others), all 13 State ratifications
+- **Bill of Rights:** the twelve amendments Congress proposed in 1789
+
+Where it helps, a document's header names the clauses it bears on, using the IDs below.
+
 ## Clause IDs
 
 Every clause has a stable ID, so review notes can cite exactly what they change:
@@ -61,7 +78,9 @@ date there are still 27 ratified amendments.
 - <https://www.archives.gov/founding-docs/amendments-11-27>
 
 The raw pages are saved in [`source/archives.gov/`](source/archives.gov/).
-`python3 scripts/build_current.py` rebuilds `current/` from them. Spelling and
+`python3 scripts/build_current.py` rebuilds `current/` from them. The reference library's
+document text is cached under `source/` too; `python3 scripts/fetch_reference.py` rebuilds
+`reference/` (it needs `pip install beautifulsoup4 markdownify lxml`). Spelling and
 punctuation follow the 1787 parchment (for example "chuse" and "defence").
 
 ## Review worksheets (Phase 2)
