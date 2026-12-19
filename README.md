@@ -21,6 +21,7 @@ just because nobody thought to bring it up.
 | Phase | Folder | Status |
 |---|---|---|
 | 1. Current text, clause-numbered | [`current/`](current/) | ✅ Done |
+| 1b. Ideas: proposals, open questions, conflicts | [`ideas/`](ideas/README.md) | 🟡 Started |
 | 2. Line-by-line review (redline: removals, changes, additions, with reasons) | [`review/`](review/) | 🟡 Worksheets ready |
 | 3. Clean consolidated draft, no amendments | `draft/` | — |
 
