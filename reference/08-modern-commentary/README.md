@@ -10,6 +10,7 @@ documents in this library before relying on them. The fact-check notes below do 
 | [The Ancient Invention That Solves Corruption](spectacles-sortition-2026.md) (Spectacles) | April 2026 | Sortition: filling public offices by lottery, as in Athens and in modern citizens' assemblies |
 | [Why America Needs (Way) More Politicians](spectacles-house-size-2026.md) (Spectacles with Mr. Beat) | December 18, 2026 | Enlarging the House of Representatives beyond 435 seats |
 | [Why Seven Presidents is Better than One](spectacles-plural-executive-2026.md) (Spectacles) | May 16, 2026 | Switzerland's model: a seven-member executive shared among parties, proportional elections, and national referendums and initiatives |
+| [America Almost Had 3 Presidents](spectacles-three-presidents-2026.md) (Spectacles, *The America That Almost Was*, S1 E1) | July 3, 2026 | The presidency options the 1787 convention rejected: a plural executive, choice by Congress or by the people, other terms of office. It also argues for easier removal or early elections. |
 
 ## Ideas raised, by clause
 
@@ -61,6 +62,23 @@ listed for the review to weigh, not adopted.
 - **The defense.** Hamilton defended the outcome in [Federalist No. 70](../06-ratification/federalist/70.md):
   "the ingredients which constitute energy in the Executive are, first, unity." He argued
   directly against "two or more magistrates of equal dignity and authority."
+
+### The presidency: roads not taken in 1787
+
+From *America Almost Had 3 Presidents*. Each option was proposed at the convention; the record
+for each is in Madison's notes.
+
+| Option | Proposed by | Would touch |
+|---|---|---|
+| Three executives, one from each region (North, Middle, South) | Randolph, June 1–2 ([Yates](../05-convention/other-notes/yates.md), [Pierce](../05-convention/other-notes/pierce.md), [King](../05-convention/other-notes/king.md)). The [New Jersey Plan](../05-convention/plans/new-jersey-plan.md) left the number blank: "a federal Executive to consist of [blank] persons." | II.1.1 |
+| Congress chooses the executive and can remove it at will, which is close to a parliamentary system | Sherman, [June 1](../05-convention/madisons-notes/0601.md) and [June 2](../05-convention/madisons-notes/0602.md) | II.1.2–II.1.4, II.4.1, A12 |
+| Direct election by the people | Wilson, [June 1](../05-convention/madisons-notes/0601.md) | II.1.2–II.1.4, A12, A23 |
+| A three-year term with re-election allowed | Wilson, [June 1](../05-convention/madisons-notes/0601.md) | II.1.1 (term), A22.1 |
+| One seven-year term, no re-election. The convention's own choice until September. | Adopted [July 26](../05-convention/madisons-notes/0726.md). Replaced by four years with re-election on [September 4](../05-convention/madisons-notes/0904.md). | II.1.1, A22.1 |
+| A long term for independence: "10, 15, or even 20, years," then ineligible | Gerry, [July 24](../05-convention/madisons-notes/0724.md) | II.1.1 |
+| An executive for life | Hamilton, [June 18](../05-convention/madisons-notes/0618.md) | II.1.1 |
+| No impeachment at all | C. Pinckney, [July 20](../05-convention/madisons-notes/0720.md). Mason, Gerry and Morris argued for it the same day, and impeachment was kept. | II.4.1, I.2.5, I.3.6, I.3.7 |
+| *Modern idea:* early elections or a recall when a President has lost public support, or an easier way for Congress to remove a manifestly unfit President | The video's own proposal | II.4.1, I.3.6, I.3.7, A25.4, A20 |
 
 ## Fact-check notes
 
@@ -117,6 +135,42 @@ Checked against the primary sources in this library:
   - **Northern Ireland's two leaders are a unionist and a nationalist.** The First Minister and
     deputy First Minister come from the largest unionist and nationalist parties, not from
     religious groups as such.
+- ***America Almost Had 3 Presidents*: quotes accurate, some framing wrong.** These quotes match
+  Madison's notes word for word:
+  - Sherman: the executive carries out "the will of the Legislature" ([June 1](../05-convention/madisons-notes/0601.md));
+    Congress may remove it "at pleasure" ([June 2](../05-convention/madisons-notes/0602.md));
+  - Mason's "mere creature of the Legislature" (June 2);
+  - Wilson's popular election and three-year term (June 1);
+  - Gerry's "general with three heads" ([June 4](../05-convention/madisons-notes/0604.md));
+  - Madison on suffrage and slavery ([July 19](../05-convention/madisons-notes/0719.md));
+  - Pinckney against impeachment ([July 20](../05-convention/madisons-notes/0720.md));
+  - Gerry's "10, 15, or even 20, years" ([July 24](../05-convention/madisons-notes/0724.md));
+  - Hamilton's executive for life ([June 18](../05-convention/madisons-notes/0618.md));
+  - Federalist [No. 68](../06-ratification/federalist/68.md) and [No. 70](../06-ratification/federalist/70.md).
+
+  The seven-year single term (July 26) and its replacement by four years with re-election
+  (September 4) are also as described. Corrections:
+  - **Mason was not against removing the President.** The video groups him with Pinckney as
+    wanting the executive insulated. But on the same day as the "mere creature" line, Mason said
+    "some mode of displacing an unfit magistrate is rendered indispensable." On July 20 he
+    defended impeachment: "Shall any man be above Justice?" What Mason opposed was Congress
+    removing the President at will.
+  - **"The great difficulty lies in this…" is from Federalist No. 51.** The video credits
+    Hamilton. [No. 51](../06-ratification/federalist/51.md) is usually credited to Madison;
+    Avalon lists it as "Hamilton or Madison."
+  - **Madison didn't originate the Electoral College.** Wilson first proposed electors on
+    [June 2](../05-convention/madisons-notes/0602.md). Madison favored electors on July 19, and
+    the final design came from the committee report of September 4.
+  - **The Mason quote on three executives isn't from the debates, and the order is backwards.**
+    The quote ("one chosen from the northern, one from the middle, and one from the southern
+    states") is not in any of the convention notes in this library. Mason was out of the room for
+    the June 4 vote; the quote comes from his own notes for a speech, printed in Farrand's
+    *Records*. It also came before Paterson's plan of June 15, not after it as an elaboration.
+  - **"Hamilton and Gerry won the day" on June 4 is misleading.** The motion for a single
+    executive was Wilson's, seconded by Charles Pinckney. Hamilton's own State, New York, voted
+    against it (Yates and Lansing outvoted him).
+  - **The Randolph quote is real, but from another note-taker.** "If a single executive, those
+    remote from him would be neglected" comes from Robert Yates's notes, not Madison's.
 - **Not checked here:** the other modern statistics (Congress's approval rating, seats per person in
   other countries, the Irish and French assemblies, India's expansion) and the sources listed in
   each video.
