@@ -522,6 +522,10 @@ def build_index():
                 title = BeautifulSoup(fetch(url), "lxml").h1.get_text(" ", strip=True)
             out.append(f"| [{title}]({d}/{name}.md) | {date} | {note} |")
         out.append("")
+    out.append("## Modern Commentary\n")
+    out.append("Present-day reform arguments (video transcripts), with fact-check notes and the "
+               "proposals mapped to clauses: see [08-modern-commentary](08-modern-commentary/README.md). "
+               "These files are added by hand, not fetched by this script.\n")
     out.append("## Not included yet\n")
     out += [f"- {x}" for x in NOT_YET]
     write("README", "\n".join(out))

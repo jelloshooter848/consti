@@ -159,6 +159,10 @@ The case against ratification. Many of these objections led to the Bill of Right
 |---|---|---|
 | [Resolution of the First Congress Submitting Twelve Amendments](07-bill-of-rights/twelve-amendments-proposed-1789.md) | September 25, 1789 | Twelve proposed: ten became Amendments I–X, the second became A27 in 1992, and the first (House size) was never ratified. |
 
+## Modern Commentary
+
+Present-day reform arguments (video transcripts), with fact-check notes and the proposals mapped to clauses: see [08-modern-commentary](08-modern-commentary/README.md). These files are added by hand, not fetched by this script.
+
 ## Not included yet
 
 - Massachusetts Constitution of 1780, Part the Second (Frame of Government)
