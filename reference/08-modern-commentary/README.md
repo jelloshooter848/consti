@@ -8,6 +8,7 @@ documents in this library before relying on them. The fact-check notes below do 
 | Document | Date | Argues for |
 |---|---|---|
 | [The Ancient Invention That Solves Corruption](spectacles-sortition-2026.md) (Spectacles) | April 2026 | Sortition: filling public offices by lottery, as in Athens and in modern citizens' assemblies |
+| [Why Democracy Is Mathematically Impossible](veritasium-voting-methods-2024.md) (Veritasium) | August 27, 2024 | How the vote-counting method shapes outcomes: plurality voting, the spoiler effect and two-party lock-in (Duverger's law), ranked-choice, Borda, Condorcet, Arrow's impossibility theorem, approval voting |
 | [Why America Needs (Way) More Politicians](spectacles-house-size-2026.md) (Spectacles with Mr. Beat) | December 18, 2026 | Enlarging the House of Representatives beyond 435 seats |
 | [Why Seven Presidents is Better than One](spectacles-plural-executive-2026.md) (Spectacles) | May 16, 2026 | Switzerland's model: a seven-member executive shared among parties, proportional elections, and national referendums and initiatives |
 | [America Almost Had a Parliament](spectacles-parliament-2026.md) (Spectacles, *The America That Almost Was*, S1 E2) | August 7, 2026 | The Congress options the 1787 convention rejected: one chamber, a Senate apportioned by population, a congressional veto over State laws. It argues equal Senate votes break political equality. |
@@ -126,6 +127,33 @@ for each is in Madison's notes.
 and the number of justices, to Congress. Judges serve "during good Behaviour." Nothing in the
 text grants the power to strike down laws in so many words. It rests on III.2.1 ("all Cases …
 arising under this Constitution"), VI.2 (supremacy), and *Marbury v. Madison* (1803).
+
+### Voting methods
+
+From *Why Democracy Is Mathematically Impossible*. **The Constitution names no voting method.**
+- **Congress:** I.4.1 leaves the "Times, Places and Manner" of congressional elections to each
+  State legislature, but Congress "may at any time by Law make or alter such Regulations."
+- **The Electoral College:** II.1.2 leaves the "Manner" of choosing presidential electors to each
+  State legislature.
+
+So plurality voting ("first past the post"), single-member districts and the winner-take-all
+Electoral College all rest on State law and federal statute, not on the text. That's why Maine
+and Alaska can use ranked-choice voting today. A rewrite can keep that flexibility or fix a
+method in the text.
+
+| Idea | Would touch |
+|---|---|
+| Require a majority winner, through a runoff or ranked-choice voting (instant runoff), instead of a plurality | I.4.1, II.1.2, A12.1, A17.1 |
+| Fix a specific counting method in the text: ranked-choice, Condorcet (whoever beats every rival head to head), or a rated method such as approval voting | I.4.1, II.1.2 |
+| Leave the method to law, but require that it avoid the spoiler effect, or let States choose among approved methods | I.4.1 |
+| Proportional representation, so seats follow vote shares and more than two parties win (also in the Swiss video) | I.2.1, I.4.1 |
+| Replace the Electoral College with a national popular vote under one of these methods | II.1.2, II.1.3, A12, A23 |
+| The House contingent election (A12.1: one vote per State delegation when no candidate has an Electoral College majority) is itself a runoff method and needs review with any change | A12.1, A20.3, A20.4 |
+
+Links to other files: Madison's argument for a large republic in
+[Federalist No. 10](../06-ratification/federalist/10.md) is an argument about how factions add up,
+which is what this video's mathematics is about. Sortition (first video above) avoids elections
+entirely.
 
 ## Fact-check notes
 
@@ -292,6 +320,26 @@ Checked against the primary sources in this library:
   - **Gerry as "the fiercest opponent of democracy" is opinion.** Gerry later refused to sign the
     Constitution, partly because it had no bill of rights.
   - **Federalist No. 51** is again credited to Hamilton; it's usually credited to Madison.
+- ***Why Democracy Is Mathematically Impossible*: accurate on the theory.** No document in this
+  library bears on it, so this check is from general record. The description of plurality
+  voting, the spoiler effect, Duverger's law, instant runoff and its non-monotonicity (doing worse
+  can help a candidate win), the Borda count, Condorcet's method and paradox, Llull's earlier
+  discovery (his *Ars eleccionis* was rediscovered in 2001), and Arrow's theorem (1951; Nobel Prize
+  1972) is standard. The 2000 Florida figures (a margin under 600 votes, nearly 100,000 for Nader)
+  and the 35-candidate Minneapolis mayoral race of 2013 match the record. Notes:
+  - **Rated voting gets around Arrow's theorem, not around strategic voting.** Arrow's theorem
+    covers ranked systems only. But the Gibbard–Satterthwaite results (1973–1975), which the video
+    doesn't mention, show that every deterministic method with three or more candidates, including
+    approval voting, can reward voting insincerely in some cases.
+  - **Approval voting is in use in the U.S.** Fargo, North Dakota adopted it in 2018 and St. Louis
+    in 2020. These are city elections, so the video's "hasn't been widely used in large-scale
+    elections" still holds.
+  - **"Most states use first past the post for the Electoral College" needs a gloss.** States
+    choose electors statewide by plurality, winner-take-all, except Maine and Nebraska, which award
+    some electors by congressional district. Maine has also used ranked-choice voting in
+    presidential elections since 2020.
+  - **Not checked:** the claim that approval voting raises turnout and reduces negative
+    campaigning, the papal-election history, and the British Parliament figures.
 - **Not checked here:** the other modern statistics (Congress's approval rating, seats per person in
   other countries, the Irish and French assemblies, India's expansion) and the sources listed in
   each video.
