@@ -384,22 +384,27 @@ President and Senate can choose the successor.
    one appointment per year (two per election) give exactly 18 justices with no floor rule
    needed, and remove all strategic retirement and death timing.
 
-### CRT-6 🟢 The Senate must vote on time, or the nominee takes office
+### CRT-6 🟢 The Senate must vote within 90 days on every nomination, or the nominee takes office
 
 Decided December 20, 2026. If the Senate doesn't hold a confirmation vote on a Supreme Court
 nominee within a set period, the nominee is appointed without its consent. The Senate can
 still reject a nominee by voting; only inaction is overridden. (In 2016, Merrick Garland's
 nomination sat for 293 days without a hearing or a vote.)
 
-- **Would change:** II.2.2.
+- **Decided December 20, 2026:**
+  - a **90-day** deadline;
+  - it applies to **every nomination that needs Senate confirmation**: justices, lower-court
+    judges, the Attorney General, the officers of both executives, ambassadors, and choices
+    made by the executive council.
+- **Would change:** II.2.2. It may also make the recess-appointment clause (II.2.3) largely
+  unnecessary.
 - **Open:**
-  - The length of the deadline (for example 60, 90 or 120 days).
-  - Whether committee delay counts as inaction (recommended: yes; the clock runs from
-    nomination to a vote of the full Senate).
-  - Recesses.
-  - Whether the rule extends to other nominations: the Chief Administrator's officers, the
-    Attorney General, lower-court judges.
+  - Does committee delay count as inaction? (Recommended: yes; the clock runs from nomination
+    to a vote of the full Senate.)
+  - Recesses: does the clock pause?
   - What happens after a rejection (a new nomination within a set time?).
+  - Military promotions: there are thousands a year, usually confirmed in batches. Confirm that
+    the rule covers them.
 
 ### CRT-2 🟢 Cases heard by randomly drawn panels of justices
 
