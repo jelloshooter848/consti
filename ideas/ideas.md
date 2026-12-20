@@ -236,7 +236,27 @@ representative of the people."
 > | (a) Only the biennial appointment adds justices; vacancies aren't refilled | Settles at about 9 to 14 (18 to 28 years of service ÷ 2), close to today's size |
 > | (b) Vacancies are refilled, plus the biennial seat | Grows by one every two years without limit: about 19 in 20 years, 29 in 40, 59 in 100 |
 >
-> **Still open:** reading (a) or (b), or a middle course (see the discussion).
+> **Decided December 20, 2026: a floor of 18 justices.**
+> - **Below 18** (as at the start): vacancies are refilled, *and* the biennial appointment
+>   continues.
+> - **At 18 or above:** vacancies are not refilled; only the biennial appointment adds
+>   justices.
+>
+> **What this does in practice.** Without refills, one appointment every two years would
+> sustain only about 9 to 14 justices. So the Court will keep drifting back down to the
+> floor, which makes the floor the Court's working size: it will usually sit at **18 to 20**,
+> touching 18, adding a scheduled seat, and losing one through departure. It would go much
+> above 20 only if justices served more than about 36 years on average.
+>
+> **Getting there:** from 9 justices today, refills plus one seat every two years reach 18 in
+> about 18 years (9 elections). A transition rule could get there faster (for example, three
+> extra appointments at each of the first three elections).
+>
+> **Still open:**
+> - **Timing of refills.** Refill as soon as a seat opens, or only at the next biennial
+>   appointment? (Recommended: refill only on the biennial date, so every appointment is
+>   scheduled and none depends on when someone dies or retires.)
+> - **The transition rate.**
 
 *Original version:* one appointment per presidential term.
 
