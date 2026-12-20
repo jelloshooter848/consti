@@ -300,6 +300,38 @@ representative of the people."
   - **The Senate.** What if the Senate never acts? (Compare AUD-2d.)
   - **Who nominates.** The President, or the Chief Administrator?
 
+### CRT-5 🟡 Retirement incentives under the floor rule
+
+Raised December 20, 2026. Most vacancies come from retirement, not death: about three in
+four over the last 28, by your count. Only three justices have died in office since 1954:
+Rehnquist, Scalia and Ginsburg. Many retirements today are timed so that a like-minded
+President and Senate can choose the successor.
+
+**How the floor rule changes that:**
+- **Above 18,** a retirement isn't refilled, so retiring gives the justice's side nothing.
+  Expect justices to stay longer, often until death or incapacity. The Court ages, and
+  questions about whether a justice can still do the job become more common.
+- **Strategic timing survives at the floor.** When the Court sits at exactly 18, a retirement
+  *is* refilled. A justice who wants a replacement can wait for that window, which comes often
+  because the Court hovers between 18 and 20. Refilling only on the scheduled date (pending
+  decision) blunts this, but doesn't remove it.
+- **Effect on size:** longer service raises the Court's natural size (about years of service ÷
+  2). But the floor stays in control unless service averages more than about 36 years.
+
+**Possible responses (undecided):**
+1. **A mandatory retirement age** for justices (for example 75 or 80). Canada and the UK use
+   75, and most States set one for their own judges. Departures become predictable and the
+   incapacity problem shrinks.
+2. **Senior status.** A retiring justice keeps title and pay and can sit on panels, but leaves
+   the full-Court vote and stops counting toward the floor. Lower federal judges already do
+   this.
+3. **A procedure for incapacity:** a way to retire a justice who can no longer serve, with
+   due process. It might be modeled on A25.4, or handled by the Auditor or a lower-court
+   panel.
+4. **Fixed terms instead of life tenure** (reopens CRT-3). For example, 18-year terms with
+   one appointment per year (two per election) give exactly 18 justices with no floor rule
+   needed, and remove all strategic retirement and death timing.
+
 ### CRT-2 🟢 Cases heard by randomly drawn panels of justices
 
 - **Source:** Conv. §1, §2. Courts of appeals already work this way, with panels plus review
