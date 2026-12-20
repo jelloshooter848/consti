@@ -151,6 +151,29 @@ Options:
 - **Q15.** Do the cabinet officers need Senate confirmation (II.2.2)?
 - **Q16.** A name for the executive offices as a group (EXE-6). Is one needed?
 
+### Q17. Which branch holds the Attorney General and the Auditor?
+
+Raised December 20, 2026. Options for each office:
+1. **The executive branch, as a "plural executive."** This is the State model: Texas, for
+   example, names the governor, attorney general, comptroller and others as separate
+   executive officers, each chosen independently. The text must say plainly that the
+   President and the Chief Administrator don't control them. Under the current text, *Trump
+   v. United States* (2024) held the President's control of Justice Department investigations
+   "conclusive and preclusive."
+2. **The judicial branch.** As in Italy and France, where prosecutors are magistrates. This
+   mixes prosecuting and judging, and gives the Court power over an office whose cases it
+   decides.
+3. **A separate article of independent officers, not a fourth branch.** Compare South
+   Africa's Chapter 9 ("State Institutions Supporting Constitutional Democracy"): the
+   Auditor-General and the Public Protector are independent of all three branches and subject
+   only to the constitution and the law. Each office holds a defined slice of power, checked
+   by impeachment, the budget and the courts. A cautionary case is Venezuela's 1999 "Citizen
+   Power" branch (prosecutor, comptroller, ombudsman), which was captured by the governing
+   party.
+
+**Recommended:** option 3 for both offices. The Auditor can still sit on the executive
+council as a specific duty, without being an executive officer. Pending your decision.
+
 ## Conflicts between ideas
 
 These pairs pull against each other. Resolve them deliberately.
