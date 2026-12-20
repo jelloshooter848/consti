@@ -73,11 +73,11 @@ caretaker?
 
 - **Vacancies.** Are seats left by death or retirement refilled, or does only the
   per-term appointment add justices?
-- **Size (goal: much larger).** One appointment per term settles at only 5 to 7 justices. How many appointments per term or per year? (See the table under CRT-1.) Was: If not, two
-  appointments per term would level off around 13. A fixed term per justice would set the size
-  exactly.
-- **Panels.** How do random panels fit a Court that small? What panel size, and when does
-  the full Court sit?
+- **Size (goal: much larger).** One appointment per term settles at only 5 to 7 justices.
+  How many appointments per term or per year? (See the table under CRT-1.) Alternatively, a
+  fixed term per justice sets the size exactly: appointments per year × term length.
+- **Panels.** What panel size, and when does the full Court sit? The Ninth Circuit's
+  model is panels of three, plus a randomly drawn panel of 11 for rehearings by the full court.
 - **Who nominates.** The President, or the Chief Administrator?
 - **A Senate that doesn't act.** The Auditor's deadline power (AUD-2d), or an automatic
   confirmation?
