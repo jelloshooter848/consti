@@ -398,13 +398,11 @@ nomination sat for 293 days without a hearing or a vote.)
     made by the executive council;
   - **committee delay counts as inaction:** the clock runs from nomination until a vote of the
     full Senate;
-  - **recesses pause the clock.**
+  - **recesses pause the clock, up to a total of 60 days per nomination.** The longest any
+    nomination can wait is therefore 150 days.
 - **Would change:** II.2.2. It may also make the recess-appointment clause (II.2.3) largely
   unnecessary.
 - **Open:**
-  - Define "recess" so short adjournments can't be used to stop the clock indefinitely. For
-    example, only recesses longer than 10 days pause it, or the pause is capped at a total of
-    60 days per nomination.
   - What happens after a rejection (a new nomination within a set time?).
   - Military promotions: there are thousands a year, usually confirmed in batches. Confirm that
     the rule covers them.
