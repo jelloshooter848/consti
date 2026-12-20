@@ -151,7 +151,12 @@ Options:
 - **Q15.** Do the cabinet officers need Senate confirmation (II.2.2)?
 - **Q16.** A name for the executive offices as a group (EXE-6). Is one needed?
 
-### Q17. Which branch holds the Attorney General and the Auditor?
+### Q17. ✔ Decided: Which branch holds the Attorney General and the Auditor?
+
+**Answer (December 20, 2026):** a separate article of independent officers covers both. It
+is not a fourth branch; it is independent of the legislative, executive and judicial
+branches. The Auditor keeps its seat on the executive council as a specific duty, not as an
+executive officer. See EXE-14.
 
 Raised December 20, 2026. Options for each office:
 1. **The executive branch, as a "plural executive."** This is the State model: Texas, for
@@ -171,8 +176,7 @@ Raised December 20, 2026. Options for each office:
    Power" branch (prosecutor, comptroller, ombudsman), which was captured by the governing
    party.
 
-**Recommended:** option 3 for both offices. The Auditor can still sit on the executive
-council as a specific duty, without being an executive officer. Pending your decision.
+**Recommended and adopted:** option 3 for both offices.
 
 ## Conflicts between ideas
 

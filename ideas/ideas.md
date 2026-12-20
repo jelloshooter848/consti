@@ -167,7 +167,7 @@ counter-intelligence. Its decision rule and what happens on deadlock still need 
 
 ### EXE-13 🟢 The executive council: the President, the Chief Administrator and the Auditor-in-Chief
 
-Decided December 20, 2026. The Auditor counts as one of the three executive officers. The
+Decided December 20, 2026. The Auditor sits on the council; its placement in a separate article was decided under EXE-14. The
 three form a council that decides by majority on specified matters. So far that means
 choosing Supreme Court refills under the floor (CRT-1); it may also cover agencies that sit on
 the line between the two executives (EXE-11).
@@ -182,6 +182,26 @@ the line between the two executives (EXE-11).
     which is a tension. One fix: the Auditor investigates the council's own decisions only
     through referral to the courts.
   - What else the council decides, and a name for it.
+
+### EXE-14 🟢✔ A separate article for independent officers: the Attorney General and the Auditor-in-Chief
+
+Decided December 20, 2026. A new article of the Constitution establishes both offices as
+independent of the legislative, executive and judicial branches. It is not a fourth branch:
+each office holds only its listed powers and answers to the Constitution and the law. Both
+are checked by impeachment, the budget and the courts.
+
+- **Model:** South Africa's Chapter 9 institutions, among them its Auditor-General and Public
+  Protector. Venezuela's captured "Citizen Power" branch is the warning that independence
+  depends on how officers are chosen and removed, not on the label.
+- **The Auditor still sits on the executive council (EXE-13)**, as a specific duty, not as an
+  executive officer. That revises the earlier statement that the Auditor "counts as one of the
+  three executive officers."
+- **The article should cover:** how each officer is chosen, terms, removal, protected funding
+  (a guaranteed minimum budget, so Congress can't starve them), staff protections, and the
+  ban on anyone directing their individual decisions.
+- **Would change:** a new article. The new executive article must not vest all executive power
+  in the President alone, or courts will read prosecution as presidential (*Trump v. United
+  States*, 2024).
 
 ### WAR-3 ⚪ Emergencies cannot suspend Congress, elections or the courts
 
