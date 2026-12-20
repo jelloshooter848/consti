@@ -167,10 +167,11 @@ counter-intelligence. Its decision rule and what happens on deadlock still need 
 
 ### EXE-13 🟢 The executive council: the President, the Chief Administrator and the Auditor-in-Chief
 
-Decided December 20, 2026. The Auditor sits on the council; its placement in a separate article was decided under EXE-14. The
-three form a council that decides by majority on specified matters. So far that means
+Decided December 20, 2026. The President, the Chief Administrator and the Auditor form a
+council that decides by majority on specified matters. So far that means
 choosing Supreme Court refills under the floor (CRT-1); it may also cover agencies that sit on
-the line between the two executives (EXE-11).
+the line between the two executives (EXE-11). The Auditor sits on the council as a specific
+duty; its office is in the separate article for independent officers (EXE-14).
 
 - **This supersedes the stale grouping in EXE-6.** That grouping had the Chief Justice in
   place of the Auditor.
