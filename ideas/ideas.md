@@ -111,7 +111,7 @@ enforcement action to open or close. The Attorney General can be removed only fo
 - **Decided in principle (December 20, 2026):** Justice is independent of both executives.
   How to design it is in the [Justice briefing](briefings/justice-independence.md).
 
-### EXE-6 🟡 A collective name for the executive offices
+### EXE-6 ↪️ A collective name for the executive offices (see EXE-13)
 
 "Executive Stewardship" was suggested (Conv. §14). **It is now stale.** It grouped the
 President, the Chief Administrator and the Chief Justice, but the oversight role has since
@@ -164,6 +164,24 @@ counter-intelligence. Its decision rule and what happens on deadlock still need 
 
 - **Source:** lessons briefing, L6. Compare Morris's 1787 "Council of State" and Mason's
   executive council.
+
+### EXE-13 🟢 The executive council: the President, the Chief Administrator and the Auditor-in-Chief
+
+Decided December 20, 2026. The Auditor counts as one of the three executive officers. The
+three form a council that decides by majority on specified matters. So far that means
+choosing Supreme Court refills under the floor (CRT-1); it may also cover agencies that sit on
+the line between the two executives (EXE-11).
+
+- **This supersedes the stale grouping in EXE-6.** That grouping had the Chief Justice in
+  place of the Auditor.
+- **Open:**
+  - **Is the Attorney General a member?** Recommended: no. The Attorney General is meant to be
+    independent of the elected executives, and a council seat would draw the office into
+    political bargaining.
+  - **The Auditor as both watchdog and council member.** The Auditor oversees the other two,
+    which is a tension. One fix: the Auditor investigates the council's own decisions only
+    through referral to the courts.
+  - What else the council decides, and a name for it.
 
 ### WAR-3 ⚪ Emergencies cannot suspend Congress, elections or the courts
 
@@ -240,11 +258,13 @@ representative of the people."
 > [source transcript](sources/supreme-court-appointment-simulations.md).
 >
 > **Open:**
-> - Who are the "three executives" on the council? (See EXE-6 and EXE-11.)
-> - Does the Senate confirm the council's choices?
+> - ✔ **The council (decided December 20, 2026):** the President, the Chief Administrator and
+>   the Auditor-in-Chief, deciding by majority (see EXE-13).
+> - Does the Senate confirm the council's choices? Presumably yes, under the same deadline
+>   rule (CRT-6).
 > - Who nominates the scheduled appointments?
 > - A minimum age at appointment?
-> - A deadline for Senate action?
+> - ✔ A deadline for Senate action: decided; see CRT-6.
 > - The incapacity rules (CRT-5).
 >
 > *Previous versions, kept below:* one appointment every two years with a floor of 18; before
@@ -363,6 +383,23 @@ President and Senate can choose the successor.
 4. **Fixed terms instead of life tenure** (reopens CRT-3). For example, 18-year terms with
    one appointment per year (two per election) give exactly 18 justices with no floor rule
    needed, and remove all strategic retirement and death timing.
+
+### CRT-6 🟢 The Senate must vote on time, or the nominee takes office
+
+Decided December 20, 2026. If the Senate doesn't hold a confirmation vote on a Supreme Court
+nominee within a set period, the nominee is appointed without its consent. The Senate can
+still reject a nominee by voting; only inaction is overridden. (In 2016, Merrick Garland's
+nomination sat for 293 days without a hearing or a vote.)
+
+- **Would change:** II.2.2.
+- **Open:**
+  - The length of the deadline (for example 60, 90 or 120 days).
+  - Whether committee delay counts as inaction (recommended: yes; the clock runs from
+    nomination to a vote of the full Senate).
+  - Recesses.
+  - Whether the rule extends to other nominations: the Chief Administrator's officers, the
+    Attorney General, lower-court judges.
+  - What happens after a rejection (a new nomination within a set time?).
 
 ### CRT-2 🟢 Cases heard by randomly drawn panels of justices
 
