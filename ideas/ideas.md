@@ -315,8 +315,15 @@ President and Senate can choose the successor.
   *is* refilled. A justice who wants a replacement can wait for that window, which comes often
   because the Court hovers between 18 and 20. Refilling only on the scheduled date (pending
   decision) blunts this, but doesn't remove it.
-- **Effect on size:** longer service raises the Court's natural size (about years of service ÷
-  2). But the floor stays in control unless service averages more than about 36 years.
+- **Effect on size (revised with your figures).** The last 14 justices to retire lived on
+  average about 8.7 years afterward. If justices now serve until death instead, average
+  service rises from roughly 27 years (Stevens, O'Connor, Souter, Kennedy and Breyer averaged
+  about 27) to about 36. The Court's natural size is about years of service ÷ 2, so it rises
+  to about **18**, the floor. The floor and the natural size end up about the same: the Court
+  hovers around 18 to 20 either way, and drifts upward slowly as life expectancy grows. Not
+  every justice would stay until death (some retire because of poor health), so 15 to 18 is a
+  more cautious estimate. The bigger effect is age: more justices serving into their late
+  80s and 90s.
 
 **Possible responses (undecided):**
 1. **A mandatory retirement age** for justices (for example 75 or 80). Canada and the UK use
