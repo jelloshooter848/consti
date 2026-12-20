@@ -84,6 +84,21 @@ Under discussion: see the [Q1 briefing](briefings/q1-departments.md).
   4. Any of the above, with DOJ made independent of both (EXE-5).
 - **Would change:** II.1.1, II.2.1, II.2.2, II.3.1.
 
+### EXE-12 🟢 The Constitution names the President's departments; agencies Congress creates go to the Chief Administrator
+
+The President heads the departments named in the Constitution (core functions such as
+foreign affairs and defense); adding one takes an amendment. The Chief Administrator heads
+every department and agency created by statute.
+
+- **Source:** your proposal (December 20, 2026). Analyzed as option 5 in the
+  [Q1 briefing](briefings/q1-departments.md).
+- **Would change:** II.1.1, II.2.1, II.2.2, plus a new list of constitutional departments.
+- **Open:**
+  - Define the departments by function or by name? (Recommended: by function.)
+  - Which go on the list: Treasury? Justice? Homeland Security? Intelligence?
+  - A rule against drift between the two sides.
+  - How much Congress may reorganize the named departments by law.
+
 ### EXE-5 🟢 No elected official directs individual investigations or prosecutions
 
 Neither Congress nor either executive may order a specific investigation, prosecution, or

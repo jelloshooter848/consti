@@ -139,6 +139,76 @@ Draw the line between the outward use of force and power over citizens at home:
   - The President keeps a strong foreign-affairs role. That is the area where Federalist 70's
     case for "energy" and unity is strongest.
 
+### Option 5: The Constitution names the President's departments, and everything Congress creates goes to the Chief Administrator (your proposal)
+
+Proposed in discussion on December 20, 2026.
+
+- **The President** is head of state and heads the departments **named in the
+  Constitution**: the core, "no-brainer" ones such as State and Defense. Adding a department
+  to the President's list takes a constitutional amendment.
+- **The Chief Administrator** heads every department and agency **Congress creates by law**,
+  the EPA for example.
+
+**Why it's strong:**
+- **A clear rule for who controls what.** If an office is in the Constitution, it belongs to
+  the President; if Congress created it, it belongs to the Chief Administrator. Few disputes
+  to take to court. That meets lesson L4 (clear, written allocation).
+- **New government grows on the accountable side.** As government expands, new agencies
+  automatically go to the office Congress chooses and can hold to account. The presidency
+  can't grow by accumulating agencies, which is how today's presidency became so powerful.
+- **It fits your concerns about unaccountable agencies (CRT-4).** Agencies Congress creates
+  answer to the executive Congress chooses.
+- **Constitutionalized, not custom.** It is France's "reserved domain" written into the text,
+  rather than left to practice.
+- **The framers started this way.** The 1787 text refers to "executive Departments" without
+  naming them, and Congress created State, War and Treasury in 1789. Hamilton's list of what
+  "administration" means (Federalist No. 72: foreign negotiations, finance, the army and navy,
+  the conduct of war) is a ready-made starting list.
+
+**Problems to solve:**
+1. **Name functions, not departments.** Department names change: the War and Navy Departments
+   were merged into Defense in 1947–49, and the CIA dates from 1947. A list of names would need
+   an amendment for every reorganization. Defining the President's domain by function ("the
+   conduct of foreign relations," "command and administration of the armed forces," "foreign
+   intelligence") lets the structure change while the domain doesn't.
+2. **Prevent drift between the two sides.** Without a rule, Congress could create a parallel
+   statutory agency inside the President's domain and place it under the Chief Administrator.
+   USAID, a foreign-aid agency created outside the State Department, is a real example. A
+   President, in turn, could stretch Defense or State into domestic work. Suggested rule:
+   functions within a named domain belong to the President, whatever statute creates them;
+   the President's departments may not act outside their domain.
+3. **Which departments go on the list.** This is Q1 again, but now a permanent choice:
+   - **Foreign affairs and diplomacy (State):** clear yes.
+   - **The armed forces (Defense):** clear yes.
+   - **Foreign intelligence:** needed for diplomacy and command, as you said earlier.
+   - **Treasury:** Hamilton counted finance. But tax collection, borrowing and the budget are
+     domestic, and the budget is already the Chief Administrator's job. Sanctions are the
+     foreign-policy part.
+   - **Justice:** your earlier worry cuts both ways. If it's listed, it's under the President;
+     if not, it's under the officer Congress chooses. A third path is an independent Attorney
+     General named in the Constitution (EXE-5).
+   - **Homeland Security:** mostly domestic enforcement (immigration, the Coast Guard in
+     peacetime, emergency management).
+4. **Agencies on the line** still need rules, though fewer:
+   - **The Coast Guard:** military in war, domestic in peace.
+   - **The National Guard:** State forces until federalized.
+   - **Treasury sanctions, export controls and trade negotiation.**
+   - **FBI counter-intelligence.**
+
+   A joint council (L6, EXE-11) can handle these.
+5. **Congress still holds the purse for the President's departments.** That's a check worth
+   keeping. But Congress shouldn't be able to strip a constitutional department of its core
+   functions by law. Decide how far funding and organizing laws may go.
+6. **Appointments:** the President appoints the officers of named departments and the Chief
+   Administrator appoints the rest, with Senate confirmation for both?
+7. **The guns stay with the President.** The other AI's objection still applies to Defense
+   and intelligence. The answer is your war and emergency limits (WAR-1, WAR-2, WAR-3) and the
+   Weimar safeguards (EXE-10), not moving Defense.
+
+**How it compares:** option 5 lands near option 4, but it replaces a one-time sorting of
+today's departments with a **standing rule** that sorts every future agency automatically.
+That makes it the stronger version.
+
 ## Sub-questions, whichever option is chosen
 
 - **Straddling agencies:** Treasury's sanctions work, border enforcement, the FBI's
