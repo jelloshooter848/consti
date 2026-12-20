@@ -125,4 +125,8 @@ checks.
 
 ## Decision
 
-*Pending.*
+- **December 20, 2026: appointed and confirmed, not elected** (Decision 2, option A or B).
+  The Attorney General is nominated and then confirmed by a Senate supermajority, serves a
+  single fixed term, and can be removed only for cause.
+- **Still open:** who nominates (the President or the Chief Administrator). Also open: the
+  exact supermajority and term length, and Decisions 1, 5 and 6.
