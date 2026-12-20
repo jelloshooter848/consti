@@ -1,6 +1,6 @@
 # Q1: Who runs the federal departments?
 
-**Status:** 🟡 under discussion. This briefing sets out the choice; the decision goes in the
+**Status:** 🟢 decided (December 20, 2026); see Decision at the end. This briefing sets out the choice; the decision goes in the
 Decision section at the end.
 Related: EXE-1, EXE-3, EXE-4, EXE-5 in [`ideas.md`](../ideas.md).
 
@@ -222,4 +222,23 @@ That makes it the stronger version.
 
 ## Decision
 
-*Pending.*
+**Decided December 20, 2026: option 5, with the minimal list and an independent Justice.**
+
+- **President (head of state):** heads the departments the Constitution names, defined by
+  function:
+  - the conduct of foreign relations (today's State Department);
+  - command and administration of the armed forces (Defense);
+  - foreign intelligence.
+
+  Adding a function takes a constitutional amendment.
+- **Chief Administrator (head of government, chosen by Congress):** heads every department
+  and agency Congress creates by law. Today that would include Treasury, Homeland Security
+  and all domestic departments.
+- **Justice:** independent of both executives, as a separate office created by the
+  Constitution. Its design is in the [Justice briefing](justice-independence.md).
+
+**Still to settle:**
+- a rule against drift between the two sides (problem 2 under option 5);
+- the agencies on the line, and the joint council (EXE-11);
+- appointments;
+- how far Congress may reorganize the named departments by law.

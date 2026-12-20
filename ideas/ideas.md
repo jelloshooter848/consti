@@ -61,9 +61,9 @@ States**.
   Senate's 100 votes barely count. The House alone would in effect choose. See open
   question Q5.
 
-### EXE-4 🟡 Who controls the departments: the President, the Chief Administrator, or a split?
+### EXE-4 ↪️ Who controls the departments: the President, the Chief Administrator, or a split?
 
-Under discussion: see the [Q1 briefing](briefings/q1-departments.md).
+Resolved by EXE-12; see the [Q1 briefing](briefings/q1-departments.md).
 
 - **Your instinct (Conv. §8):** State, Treasury, Defense, Justice and Homeland Security stay
   under the President.
@@ -84,7 +84,7 @@ Under discussion: see the [Q1 briefing](briefings/q1-departments.md).
   4. Any of the above, with DOJ made independent of both (EXE-5).
 - **Would change:** II.1.1, II.2.1, II.2.2, II.3.1.
 
-### EXE-12 🟢 The Constitution names the President's departments; agencies Congress creates go to the Chief Administrator
+### EXE-12 🟢✔ Decided: the Constitution names the President's departments; agencies Congress creates go to the Chief Administrator
 
 The President heads the departments named in the Constitution (core functions such as
 foreign affairs and defense); adding one takes an amendment. The Chief Administrator heads
@@ -93,13 +93,14 @@ every department and agency created by statute.
 - **Source:** your proposal (December 20, 2026). Analyzed as option 5 in the
   [Q1 briefing](briefings/q1-departments.md).
 - **Would change:** II.1.1, II.2.1, II.2.2, plus a new list of constitutional departments.
-- **Open:**
-  - Define the departments by function or by name? (Recommended: by function.)
-  - Which go on the list: Treasury? Justice? Homeland Security? Intelligence?
+- **Decided (December 20, 2026):** the minimal list, defined by function: foreign
+  relations, the armed forces, foreign intelligence. Justice is independent of both
+  executives (EXE-5).
+- **Open:
   - A rule against drift between the two sides.
   - How much Congress may reorganize the named departments by law.
 
-### EXE-5 🟢 No elected official directs individual investigations or prosecutions
+### EXE-5 🟢 An independent Justice; no elected official directs individual investigations or prosecutions
 
 Neither Congress nor either executive may order a specific investigation, prosecution, or
 enforcement action to open or close. The Attorney General can be removed only for cause.
@@ -107,8 +108,8 @@ enforcement action to open or close. The Attorney General can be removed only fo
 - **Source:** Conv. §9 (in answer to your DOJ concern); the last sentence of the Conv. §13
   draft.
 - **Would change:** a new clause, probably in Article II.
-- **Open:** for-cause removal of the Attorney General, as the conversation suggested, isn't yet
-  your position.
+- **Decided in principle (December 20, 2026):** Justice is independent of both executives.
+  How to design it is in the [Justice briefing](briefings/justice-independence.md).
 
 ### EXE-6 🟡 A collective name for the executive offices
 

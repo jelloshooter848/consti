@@ -6,7 +6,11 @@ idea's status.
 
 ## Big structural choices (decide these first)
 
-### Q1. Who runs the federal departments?
+### Q1. ✔ Decided: Who runs the federal departments?
+
+**Answer (December 20, 2026):** the Constitution names the President's functions (foreign
+relations, the armed forces, foreign intelligence); everything Congress creates goes to the
+Chief Administrator; Justice is independent of both. See EXE-12.
 
 Briefing: [`briefings/q1-departments.md`](briefings/q1-departments.md).
 
