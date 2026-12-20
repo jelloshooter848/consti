@@ -225,7 +225,20 @@ representative of the people."
 
 ## 3. The judiciary
 
-### CRT-1 🟢 One Supreme Court appointment per presidential term, with no fixed number of justices
+### CRT-1 🟢 One Supreme Court appointment after each regular federal election (every two years), with no fixed number of justices
+
+> **Revised December 20, 2026:** changed from one appointment per presidential term to one
+> after each regularly scheduled federal election, every two years. A four-year presidential
+> term therefore brings two appointments. The new Senate, just elected, confirms.
+>
+> | Reading | Court size |
+> |---|---|
+> | (a) Only the biennial appointment adds justices; vacancies aren't refilled | Settles at about 9 to 14 (18 to 28 years of service ÷ 2), close to today's size |
+> | (b) Vacancies are refilled, plus the biennial seat | Grows by one every two years without limit: about 19 in 20 years, 29 in 40, 59 in 100 |
+>
+> **Still open:** reading (a) or (b), or a middle course (see the discussion).
+
+*Original version:* one appointment per presidential term.
 
 > **Two readings of "one per term" (clarified December 20, 2026):**
 > - **(a) Only the per-term appointment adds justices; seats left by death or retirement
