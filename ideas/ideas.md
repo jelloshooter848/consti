@@ -227,6 +227,16 @@ representative of the people."
 
 ### CRT-1 🟢 One Supreme Court appointment per presidential term, with no fixed number of justices
 
+> **Two readings of "one per term" (clarified December 20, 2026):**
+> - **(a) Only the per-term appointment adds justices; seats left by death or retirement
+>   aren't refilled.** The Court settles at (appointments per year) × (average years of
+>   service), about 5 to 7. The table below uses this reading.
+> - **(b) Every vacancy is refilled, *plus* one extra seat each term.** The Court never
+>   settles; it grows by one every four years: about 14 in 20 years, 19 in 40 years, 34 in
+>   100 years. Slow, steady, unlimited growth.
+>
+> Which reading is meant is still to decide.
+>
 > **Goal clarified (December 20, 2026): a much larger Court, with ordinary cases heard by
 > panels.** One appointment per presidential term does **not** achieve that. The Court's
 > size settles at about (appointments per year) × (average years of service). At one per
