@@ -225,7 +225,32 @@ representative of the people."
 
 ## 3. The judiciary
 
-### CRT-1 🟢 One Supreme Court appointment after each regular federal election (every two years), with no fixed number of justices
+### CRT-1 🟢 One Supreme Court appointment every year, settling at about 31 justices; a floor of 19 from 2040
+
+> **Current leaning (December 20, 2026):**
+> 1. **One scheduled appointment every year.** No fixed size; the Court settles at about 31
+>    justices (90 percent range 26–35).
+> 2. **A floor of 19, in force only from 2040,** so it can't be seen as favoring whoever holds
+>    power in the near term. Below the floor, departures are refilled at the next scheduled
+>    date, in addition to the regular appointment.
+> 3. **Refills under the floor are chosen by a different process:** a joint council of the
+>    executives, rather than the usual nominating authority.
+>
+> Checked by simulation: see the [check](briefings/court-size-simulation-check.md) and the
+> [source transcript](sources/supreme-court-appointment-simulations.md).
+>
+> **Open:**
+> - Who are the "three executives" on the council? (See EXE-6 and EXE-11.)
+> - Does the Senate confirm the council's choices?
+> - Who nominates the scheduled appointments?
+> - A minimum age at appointment?
+> - A deadline for Senate action?
+> - The incapacity rules (CRT-5).
+>
+> *Previous versions, kept below:* one appointment every two years with a floor of 18; before
+> that, one appointment per presidential term.
+
+#### Earlier version: one appointment after each regular federal election (every two years)
 
 > **Revised December 20, 2026:** changed from one appointment per presidential term to one
 > after each regularly scheduled federal election, every two years. A four-year presidential

@@ -39,5 +39,9 @@ provisions become a closing schedule.
   the Supreme Court, the Senate, House size, war and emergency powers, and agency deference.
   Only your stated positions count as leanings in the register. The assistant's suggestions
   are marked ⚪ until you weigh in.
+- [`sources/supreme-court-appointment-simulations.md`](sources/supreme-court-appointment-simulations.md):
+  your conversation with another AI about vacancy history and simulations of scheduled
+  appointments. Checked independently in
+  [`briefings/court-size-simulation-check.md`](briefings/court-size-simulation-check.md).
 - [`../reference/08-modern-commentary/`](../reference/08-modern-commentary/README.md): video
   commentary, each with ideas mapped to clauses.
