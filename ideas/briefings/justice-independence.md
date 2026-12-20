@@ -83,6 +83,21 @@ A variant of option D, with Senate confirmation added.
 - **It interacts with the Court's new structure (CRT-1, CRT-2).** With random panels and a
   changing number of justices, who exactly nominates? The full Court? The Chief Justice?
 
+**How a much larger Court (CRT-1, CRT-2) changes this:**
+- **The conflict of interest shrinks.** With random panels, a given prosecution appeal is
+  heard by a few of many justices. Each justice's stake in the Attorney General is diluted.
+  The appearance problem shrinks with it, though it doesn't vanish: the whole Court made the
+  nomination.
+- **Partisan capture gets harder.** With two-thirds required, a Court of 25 needs 17 votes,
+  a broad coalition rather than one swing justice. And if appointments come on a regular
+  schedule over decades, the Court mirrors many Presidents rather than the last one or two.
+- **Politicization doesn't disappear.** Large courts still divide along party lines (full-court
+  votes in the federal appeals courts often do). A big Court choosing a prosecutor can still
+  become a partisan contest, just one fought between blocs rather than over a single seat.
+- **The two safeguards trade places.** With a small Court, the shortlist was the stronger
+  safeguard. With a large Court, a **two-thirds vote of the full Court** works well on its own
+  and is simpler.
+
 **Ways to reduce the problems:**
 1. **A Court supermajority to nominate** (for example two-thirds of the justices), so no
    one-vote majority can choose. This forces a nominee acceptable across the Court's own

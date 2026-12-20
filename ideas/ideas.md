@@ -227,6 +227,23 @@ representative of the people."
 
 ### CRT-1 🟢 One Supreme Court appointment per presidential term, with no fixed number of justices
 
+> **Goal clarified (December 20, 2026): a much larger Court, with ordinary cases heard by
+> panels.** One appointment per presidential term does **not** achieve that. The Court's
+> size settles at about (appointments per year) × (average years of service). At one per
+> four years and about 18 to 28 years of service, that is roughly 5 to 7 justices. The rate
+> has to rise to reach a large Court:
+>
+> | Appointments | Size it settles at (18–28 years of service) |
+> |---|---|
+> | 1 per presidential term | about 5–7 |
+> | 2 per term | about 9–14 |
+> | 1 per year (4 per term) | about 18–28 |
+> | 2 per year | about 36–56 |
+>
+> Precedent for a large court that sits in panels: the Ninth Circuit has 29 judgeships. It
+> hears cases in panels of three, and its "full court" rehearings use a randomly drawn panel
+> of 11. *(General record.)* That is a working model for CRT-2.
+
 - **Source:** Conv. §1, §2.
 - **Would change:** III.1.1, II.2.2.
 - **Open:**

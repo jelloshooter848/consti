@@ -73,7 +73,7 @@ caretaker?
 
 - **Vacancies.** Are seats left by death or retirement refilled, or does only the
   per-term appointment add justices?
-- **Size.** Is a Court that levels off around 6 or 7 justices what you want? If not, two
+- **Size (goal: much larger).** One appointment per term settles at only 5 to 7 justices. How many appointments per term or per year? (See the table under CRT-1.) Was: If not, two
   appointments per term would level off around 13. A fixed term per justice would set the size
   exactly.
 - **Panels.** How do random panels fit a Court that small? What panel size, and when does
