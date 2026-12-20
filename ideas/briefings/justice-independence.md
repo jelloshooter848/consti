@@ -52,6 +52,49 @@ political justice minister.
 | **D. Chosen by the judiciary** | Tennessee's Supreme Court appoints its attorney general, for an 8-year term | Far from electoral politics | Judges would then hear cases brought by their own appointee. Accountable to almost no one (the *Morrison* problem). |
 | **E. Nominated by a bipartisan panel, then confirmed** | Judicial nominating commissions in many States | Neither party controls the shortlist | More complex. Who sits on the panel becomes the real fight. |
 
+### Option F: The Supreme Court nominates, the Senate confirms (your proposal, December 20, 2026)
+
+A variant of option D, with Senate confirmation added.
+
+**For:**
+- **Both elected executives are out of the choice.** Neither the President nor the Chief
+  Administrator, the officials most likely to be investigated, picks the investigator.
+- **It matches your Auditor reasoning:** the judiciary is the branch least exposed to what
+  the office does. Justices are rarely subjects of federal prosecution.
+- **There is precedent:**
+  - Tennessee's Supreme Court appoints its attorney general (with no confirmation step).
+  - Under today's II.2.2, Congress may vest the appointment of inferior officers in "the
+    Courts of Law." Federal district courts already appoint interim U.S. Attorneys
+    (28 U.S.C. § 546(d)).
+  - *Morrison v. Olson* (1988) upheld judges appointing an independent counsel.
+- **Senate confirmation** adds a democratic check the Tennessee model lacks.
+
+**Against:**
+- **The courts would rule on prosecutions brought by their own nominee.** The Justice
+  Department is the most frequent litigant in federal court. Every criminal appeal that
+  reaches the Supreme Court would have the Court's own choice on one side. Judges already
+  review prosecutors daily, so this is manageable, but the appearance problem is real.
+- **It could politicize the Court.** Choosing the nation's chief prosecutor becomes a
+  partisan prize inside the Court. A 5–4 nomination would look like a party pick and wear
+  down the Court's appearance of neutrality, its main source of authority.
+- **Accountability is two steps removed.** Voters elect the President, who nominates
+  justices, who nominate the Attorney General. Senate confirmation helps; a supermajority
+  helps more.
+- **It interacts with the Court's new structure (CRT-1, CRT-2).** With random panels and a
+  changing number of justices, who exactly nominates? The full Court? The Chief Justice?
+
+**Ways to reduce the problems:**
+1. **A Court supermajority to nominate** (for example two-thirds of the justices), so no
+   one-vote majority can choose. This forces a nominee acceptable across the Court's own
+   divides.
+2. **A shortlist:** the Court sends three names; the Chief Administrator (or the Senate)
+   chooses one, and the Senate confirms. That spreads the choice so no branch owns it.
+3. **The nomination is the Court's only role.** Removal is by impeachment or a for-cause
+   proceeding in a lower court, never by the Supreme Court, so the Court can't hold the job
+   over the Attorney General.
+4. **Recusal:** in a case about the Attorney General's own conduct, the justices hear it
+   only as an ordinary appeal, and the Auditor investigates.
+
 **Recommended: A or B, plus a supermajority and a long fixed term.** The fixed term does most
 of the work. Once confirmed, an Attorney General who can't be fired and can't be reappointed
 owes nothing to whoever made the choice. The supermajority rules out a partisan loyalist.
