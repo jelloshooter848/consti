@@ -395,13 +395,16 @@ nomination sat for 293 days without a hearing or a vote.)
   - a **90-day** deadline;
   - it applies to **every nomination that needs Senate confirmation**: justices, lower-court
     judges, the Attorney General, the officers of both executives, ambassadors, and choices
-    made by the executive council.
+    made by the executive council;
+  - **committee delay counts as inaction:** the clock runs from nomination until a vote of the
+    full Senate;
+  - **recesses pause the clock.**
 - **Would change:** II.2.2. It may also make the recess-appointment clause (II.2.3) largely
   unnecessary.
 - **Open:**
-  - Does committee delay count as inaction? (Recommended: yes; the clock runs from nomination
-    to a vote of the full Senate.)
-  - Recesses: does the clock pause?
+  - Define "recess" so short adjournments can't be used to stop the clock indefinitely. For
+    example, only recesses longer than 10 days pause it, or the pause is capped at a total of
+    60 days per nomination.
   - What happens after a rejection (a new nomination within a set time?).
   - Military promotions: there are thousands a year, usually confirmed in batches. Confirm that
     the rule covers them.
