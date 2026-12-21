@@ -40,7 +40,15 @@ Keeps foreign recognition, treaties, receiving ambassadors, and ceremonial dutie
 
 ### EXE-3 🟢 A second executive officer, elected by Congress, who runs the government
 
-Under discussion: see the [Chief Administrator briefing](briefings/chief-administrator.md).
+**Mostly decided (December 21, 2026):**
+- the House elects, and the Senate may veto by a supermajority;
+- the Chief Administrator need not be in Congress and may hold no other office;
+- eligibility matches the President's;
+- elected anew by each new Congress;
+- equal in rank to the President, with neither directing the other;
+- the deputy and vacancy rules, and the limits on the office, are settled.
+
+Removal is still open. See the [Chief Administrator briefing](briefings/chief-administrator.md).
 
 Not to be called "Prime Minister." The working name is **Chief Administrator of the United
 States**.
@@ -151,7 +159,7 @@ votes.
 - **Source:** [lessons briefing](briefings/lessons-plural-executive.md), L3.
 - **Would change:** a new clause.
 
-### EXE-10 ⚪ The President cannot appoint or dismiss the Chief Administrator
+### EXE-10 🟢✔ The President cannot appoint, dismiss or direct the Chief Administrator, and neither can direct the other
 
 Make explicit that only Congress chooses and removes the Chief Administrator. This guards
 against the Weimar pattern.

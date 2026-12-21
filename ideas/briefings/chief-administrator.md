@@ -1,6 +1,26 @@
 # The Chief Administrator
 
-**Status:** 🟡 under discussion.
+**Status:** 🟡 mostly decided (December 21, 2026); removal is still open.
+
+## Decisions so far (December 21, 2026)
+
+1. **Selection:** the House elects. The Senate may veto the House's choice by a
+   supermajority. Still open: the threshold (two-thirds or three-fifths), how long the Senate
+   has to act, and what follows a veto.
+2. **Qualifications:** the Chief Administrator need not be a member of Congress, and may hold
+   no other office while serving. Eligibility matches the President's: age 35,
+   natural-born citizen, 14 years' residence.
+3. **Term:** elected anew by each new Congress, every two years.
+4. **Removal:** *open*, see section 4.
+5. **Relations with the President:** the two are equal in rank, and neither can appoint,
+   dismiss or direct the other. They work together only through the executive council. The
+   President keeps the veto. The Chief Administrator proposes the whole budget. Disputes over
+   powers go to the courts.
+6. **Vacancy:** the Chief Administrator names a deputy in advance from among the department
+   heads. The deputy acts until the House elects a successor within 30 days.
+7. **Limits:** the Chief Administrator cannot dissolve Congress or call early elections,
+   command the armed forces, conduct foreign relations or direct prosecutions. Any emergency
+   declarations fall under the 60-day rule.
 Related: EXE-3, EXE-9, EXE-10, EXE-12, EXE-13 in [`ideas.md`](../ideas.md); open questions Q2 and Q5.
 
 ## What's settled
