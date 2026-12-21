@@ -1,6 +1,56 @@
 # The Auditor-in-Chief
 
-**Status:** 🟡 under discussion.
+**Status:** 🟢 mostly decided (December 21, 2026). Open: §5 money and staff, §7 recusal,
+and powers AUD-2e–h.
+
+## Decisions so far (December 21, 2026)
+
+1. **Election:** in midterm years, majority winner, on a ballot with no party labels.
+   Candidates can't have held party office or partisan elected office in the previous
+   5 years. Same qualifications as the President.
+2. **Term:** one non-renewable term of 8 years.
+3. **After the term:** for 5 years, no running for President, Chief Administrator or
+   Congress, and no federal appointment.
+4. **Removal:** for misconduct, impeachment by two-thirds of the House and conviction by
+   two-thirds of the Senate (option B); for incapacity, a panel of judges decides
+   (option D). If the office falls vacant, a deputy acts until a special election.
+5. *Open:* the user asked how the other branches are funded and what the GAO is (see the
+   background below).
+6. **Powers:** AUD-2a–d are kept, with AUD-2d narrowed. Added: subpoena power and access to
+   records, and the Attorney General's duty to respond to referrals. Scope: spending and
+   administration in all three branches, not votes, rulings or decisions about whom to
+   prosecute. AUD-2e–h are not yet discussed individually.
+7. *Open:* the user asked for an example of when recusal would apply.
+8. **Who audits the Auditor:** outside peer review, congressional oversight hearings (which
+   can't direct its work), the Attorney General for crimes, and impeachment.
+
+## Background: how the branches are funded today, and the GAO
+
+- **Executive agencies:** each agency sends its request to the Office of Management and
+  Budget (OMB), which works for the President. OMB can and does change agency requests. The
+  President then sends one combined budget to Congress (Budget and Accounting Act of 1921).
+  Congress funds the government through 12 annual appropriations bills. Mandatory programs,
+  such as Social Security, run on permanent law rather than annual bills.
+- **The judiciary and Congress:** by statute (31 U.S.C. §1105(b)), the President must
+  include their requests in the budget **without change**. Congress still decides the
+  amounts.
+- **Inspectors General:** today the President's budget must show each Inspector General's
+  original request, plus the Inspector General's comments if the request was cut.
+- **The Constitution itself** protects only pay: judges' salaries can't be reduced
+  (Article III), and the President's can be neither raised nor lowered during the term
+  (Article II). No branch has a constitutional funding floor.
+- **The proposal for the Auditor** therefore puts the "unaltered request" practice into the
+  Constitution and adds something new: a funding floor and protection against targeted cuts.
+- **The GAO** (Government Accountability Office, founded in 1921 as the General Accounting
+  Office) is Congress's audit and investigation agency, in the legislative branch:
+  - about 3,500 staff;
+  - headed by the Comptroller General, who is chosen by the President from a list drawn up
+    by a congressional commission, confirmed by the Senate, and serves a 15-year term;
+  - audits agencies at Congress's request, decides contract bid protests, and issues legal
+    rulings on how money may be spent (for example, its 2020 finding that withholding
+    Ukraine aid broke the Impoundment Control Act).
+
+  Its findings carry no enforcement power of their own.
 Related: AUD-1, AUD-2a–h, EXE-13, EXE-14 in [`ideas.md`](../ideas.md); open questions Q9–Q11.
 
 ## What's settled

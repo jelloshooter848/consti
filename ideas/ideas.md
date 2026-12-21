@@ -245,9 +245,11 @@ suspend Congress, elections or the courts.
 
 ## 2. The Auditor-in-Chief (independent oversight)
 
-### AUD-1 🟢 A separate, popularly elected Auditor-in-Chief
+### AUD-1 🟢✔ A separate, popularly elected Auditor-in-Chief
 
-Under discussion: see the [Auditor-in-Chief briefing](briefings/auditor-in-chief.md).
+Decided in part (December 21, 2026). The details are in the
+[Auditor-in-Chief briefing](briefings/auditor-in-chief.md); money and staff (§5) and the
+council seat (§7) are still open.
 
 Its job is to watch all three branches for waste, abuse, corruption, and failure to perform
 their duties. You arrived at popular election because any branch that appoints the Auditor
@@ -258,30 +260,34 @@ their duties. You arrived at popular election because any branch that appoints t
   2. Folded into the Chief Justice's job (Conv. §2).
   3. An independent office, almost a fourth branch (Conv. §15).
   4. **Popularly elected (Conv. §16), the current position.**
-- **Suggested in the conversation, not yet decided by you:**
-  - a single non-renewable term of 10 to 12 years;
-  - elections held in years with no presidential race;
-  - a majority winner, with a runoff if needed.
-- **Would change:** a new article, or a new section in Article II or III.
-- **Open:**
-  - Term and timing.
-  - How the Auditor is removed, and by whom.
-  - Qualifications.
-  - Party affiliation: allowed or barred?
-  - Who funds the office? If Congress sets its budget, Congress can starve it.
+- **Decided:**
+  - elected in midterm years by majority, on a ballot with no party labels;
+  - candidates can't have held party office or partisan elected office in the previous
+    5 years;
+  - the same qualifications as the President;
+  - one non-renewable 8-year term;
+  - for 5 years after leaving, no running for President, Chief Administrator or Congress,
+    and no federal appointment;
+  - removal by impeachment with two-thirds of each chamber, or for incapacity by a panel of
+    judges;
+  - the Auditor is reviewed by outside peer review, congressional hearings (which can't
+    direct its work), the Attorney General for crimes, and impeachment.
+- **Open:** funding and staff; the GAO; recusal on the council.
 
 ### AUD-2 Proposed powers of the Auditor-in-Chief
 
 | ID | Power | Status | Note |
 |---|---|---|---|
-| AUD-2a | Houses the Inspectors General for every agency, with for-cause protection and public reports | 🟢 | Your idea (Conv. §15) |
-| AUD-2b | Sunset review: periodically reviews statutes and regulations, and forces Congress to vote to renew, revise or let them lapse | 🟢 | Your idea (Conv. §15). Open: is the result binding? Does a law lapse automatically? |
-| AUD-2c | Docket certification: can place a capped number of cases (you suggested about 4 a year) before the Supreme Court, which must hear them but decides them freely | 🟢 | Your idea (Conv. §15, §16). Open: the cap, which cases qualify, and whether the Auditor must be a party to the case |
-| AUD-2d | Duty enforcement: can trigger a deadline when a branch fails to act, for example the Senate sitting on a nomination. The Constitution supplies the consequence, such as an automatic up-or-down vote | 🟢 | Your idea (Conv. §15). The automatic-vote mechanism came from the AI |
+| AUD-2a | Houses the Inspectors General for every agency, with for-cause protection and public reports | 🟢✔ | Your idea (Conv. §15) |
+| AUD-2b | Sunset review: periodically reviews statutes and regulations, and forces Congress to vote to renew, revise or let them lapse | 🟢✔ | Your idea (Conv. §15). Open: is the result binding? Does a law lapse automatically? |
+| AUD-2c | Docket certification: can place a capped number of cases (you suggested about 4 a year) before the Supreme Court, which must hear them but decides them freely | 🟢✔ | Your idea (Conv. §15, §16). Open: the cap, which cases qualify, and whether the Auditor must be a party to the case |
+| AUD-2d | Duty enforcement: can trigger a deadline when a branch fails to act, for example the Senate sitting on a nomination. The Constitution supplies the consequence, such as an automatic up-or-down vote | 🟢✔ | Your idea (Conv. §15). Partly superseded by CRT-6 and WAR-2. Remaining uses: appropriations deadlines, missing required reports, ignored court orders |
 | AUD-2e | Automatic standing to sue over constitutional violations, overreach by statute or agency, and interference with enforcement | ⚪ | AI suggestion (Conv. §15) |
 | AUD-2f | Requires public justification of major regulations (statutory authority, costs and benefits) | ⚪ | AI suggestion. Overlaps with EXE-7 |
 | AUD-2g | Real-time audits of emergency powers, with public reports every 30 days | ⚪ | AI suggestion. Pairs with WAR-2 |
 | AUD-2h | Investigates interference with prosecutions | ⚪ | AI suggestion. Pairs with EXE-5 |
+| AUD-2i | Subpoena and access to records, including classified records through cleared staff, enforced through the courts | 🟢✔ | Added December 21, 2026 |
+| AUD-2j | Referral response: the Attorney General must publicly confirm an Auditor referral and, within a set time, say whether it will investigate | 🟢✔ | Added December 21, 2026 |
 
 **Guiding limit, which you appear to accept:** "The Auditor may force attention, but never
 decide outcomes." It cannot write or veto laws, remove officials, run agencies, decide cases,
