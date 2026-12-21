@@ -1,7 +1,7 @@
 # The Auditor-in-Chief
 
-**Status:** 🟢 mostly decided (December 21, 2026). Open: §5 money and staff, §7 recusal,
-and powers AUD-2e–h.
+**Status:** 🟢 mostly decided (December 21, 2026). Open: the rest of §5, §7 recusal, and
+powers AUD-2e–h. The Auditor may move into a People's Branch (PPL-1 in `ideas.md`).
 
 ## Decisions so far (December 21, 2026)
 
@@ -14,8 +14,11 @@ and powers AUD-2e–h.
 4. **Removal:** for misconduct, impeachment by two-thirds of the House and conviction by
    two-thirds of the Senate (option B); for incapacity, a panel of judges decides
    (option D). If the office falls vacant, a deputy acts until a special election.
-5. *Open:* the user asked how the other branches are funded and what the GAO is (see the
-   background below).
+5. **Money:** no funding floor, since no other branch has one. The GAO stays with Congress.
+   Still open: whether the budget request goes to Congress unaltered (as the courts' and
+   Congress's already do by statute) and whether targeted cuts are barred. Both could be
+   written for every branch rather than for this one alone. Staff protections and the
+   Inspectors General moving under the Auditor are not yet confirmed.
 6. **Powers:** AUD-2a–d are kept, with AUD-2d narrowed. Added: subpoena power and access to
    records, and the Attorney General's duty to respond to referrals. Scope: spending and
    administration in all three branches, not votes, rulings or decisions about whom to

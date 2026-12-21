@@ -267,14 +267,20 @@ Auditor) and by random selection (the assembly).
   is captured when the President and the legislature control who staffs it. Both of this
   branch's parts are chosen without the other branches: by national vote and by lottery.
   That is the main defence.
+- **The Attorney General does not join this branch** (user, December 21, 2026). Where it
+  goes instead is open: a separate article of its own (EXE-14), or elsewhere.
+- **The Auditor keeps its council seat** (EXE-13) for now. The council already crosses lines:
+  the President and the Chief Administrator are independent of each other, though both are
+  in the executive branch.
 - **Open:**
-  - Does the Attorney General join this branch, stay in a separate article, or go elsewhere?
-  - Does the Auditor keep its seat on the executive council (EXE-13)? Leaving it would also
-    settle the recusal question (Auditor briefing §7).
   - How the Auditor and the assembly relate: for example, the Auditor investigates and
     reports; the assembly receives the reports and acts within its listed powers.
 
-### PPL-2 🟡 A People's Assembly chosen by lottery (sortition)
+### PPL-2 🟢 A People's Assembly chosen by lottery (sortition)
+
+**Leaning (December 21, 2026):** the assembly's powers are options 1–3 below: advise, set
+the agenda, and decide conflict-of-interest questions. Review and proposing amendments
+(options 4 and 5) are not included. Size, term, selection and safeguards are open.
 
 Raised December 21, 2026. Source:
 [Spectacles, "The Ancient Invention That Solves Corruption"](../reference/08-modern-commentary/spectacles-sortition-2026.md).
@@ -296,20 +302,20 @@ Raised December 21, 2026. Source:
      looks like the country; whether service is compulsory, and how members are paid and
      protected in their jobs.
   4. **Powers.** This is the main decision. Options from weakest to strongest:
-     - advisory: it studies questions and reports;
-     - agenda-setting: it can force Congress to vote on a proposal, or send one to a national
+     1. advisory: it studies questions and reports;
+     2. agenda-setting: it can force Congress to vote on a proposal, or send one to a national
        referendum (the Irish model, made binding);
-     - deciding questions where elected officials have a **conflict of interest**: their own
+     3. deciding questions where elected officials have a **conflict of interest**: their own
        pay, ethics rules, district lines (HSE-3), election rules, term limits;
-     - review: acting on the Auditor's sunset reviews (AUD-2b), or a veto over some
+     4. review: acting on the Auditor's sunset reviews (AUD-2b), or a veto over some
        categories of law;
-     - proposing constitutional amendments (Article V).
+     5. proposing constitutional amendments (Article V).
   5. **Safeguards:** who sets its agenda and hires its staff (staff can quietly steer a
      lottery body); expert testimony from all sides; a screening like the *dokimasia*;
      protection against bribery and pressure on members.
-- **Recommended first cut (for discussion):** conflict-of-interest questions plus
-  agenda-setting. That gives the assembly real work that elected bodies handle badly, without
-  making it a rival legislature.
+- **Recommended first cut:** conflict-of-interest questions plus agenda-setting. That gives
+  the assembly real work that elected bodies handle badly, without making it a rival
+  legislature. The user chose options 1–3 (advice included).
 
 ### The Auditor-in-Chief
 
@@ -340,7 +346,9 @@ their duties. You arrived at popular election because any branch that appoints t
     judges;
   - the Auditor is reviewed by outside peer review, congressional hearings (which can't
     direct its work), the Attorney General for crimes, and impeachment.
-- **Open:** funding and staff; the GAO; recusal on the council.
+- **Decided:** no funding floor (no other branch has one); the GAO stays with Congress.
+- **Open:** an unaltered budget request and a bar on targeted cuts, possibly for every
+  branch; staff protections; recusal on the council.
 
 ### AUD-2 Proposed powers of the Auditor-in-Chief
 
