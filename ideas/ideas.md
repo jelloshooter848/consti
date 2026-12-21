@@ -247,6 +247,8 @@ suspend Congress, elections or the courts.
 
 ### AUD-1 🟢 A separate, popularly elected Auditor-in-Chief
 
+Under discussion: see the [Auditor-in-Chief briefing](briefings/auditor-in-chief.md).
+
 Its job is to watch all three branches for waste, abuse, corruption, and failure to perform
 their duties. You arrived at popular election because any branch that appoints the Auditor
 "will only pick someone who will be easy on them."
