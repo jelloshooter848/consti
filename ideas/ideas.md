@@ -38,7 +38,7 @@ Keeps foreign recognition, treaties, receiving ambassadors, and ceremonial dutie
   - Term length and limits (A22).
   - Removal (II.4.1).
 
-### EXE-3 🟢 A second executive officer, elected by Congress, who runs the government
+### EXE-3 🟢✔ Decided: a second executive officer, elected by the House, who runs the government
 
 **Mostly decided (December 21, 2026):**
 - the House elects, and the Senate may veto by a supermajority;
@@ -51,7 +51,10 @@ Keeps foreign recognition, treaties, receiving ambassadors, and ceremonial dutie
 - removal has two paths: constructive no-confidence (EXE-9), and impeachment followed by the
   vacancy rule.
 
-Still open: the details of the Senate veto. See the [Chief Administrator briefing](briefings/chief-administrator.md).
+- **Senate veto:** two-thirds within 10 days. A vetoed person may not be chosen again in that
+  Congress.
+
+Full design: [Chief Administrator briefing](briefings/chief-administrator.md).
 
 Not to be called "Prime Minister." The working name is **Chief Administrator of the United
 States**.

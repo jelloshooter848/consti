@@ -56,7 +56,9 @@ SEN-1. Weigh restoring federalism against:
 - gerrymandered legislatures;
 - having fewer offices that voters elect directly.
 
-### Q5. How does Congress choose the Chief Administrator?
+### Q5. ✔ Decided: How does Congress choose the Chief Administrator?
+
+**Answer (December 21, 2026):** the House elects. The Senate may veto by two-thirds within 10 days. A vetoed person can't be chosen again in that Congress. Removal is by a constructive no-confidence vote, or by impeachment. See the [briefing](briefings/chief-administrator.md).
 
 A joint session with a House of about 3,300 and a Senate of 100 makes the Senate's votes
 irrelevant. Options:

@@ -1,12 +1,16 @@
 # The Chief Administrator
 
-**Status:** 🟢 mostly decided (December 21, 2026). Details of the Senate veto are still open.
+**Status:** 🟢 decided (December 21, 2026), apart from the optional extras listed under decision 4.
 
 ## Decisions so far (December 21, 2026)
 
-1. **Selection:** the House elects. The Senate may veto the House's choice by a
-   supermajority. Still open: the threshold (two-thirds or three-fifths), how long the Senate
-   has to act, and what follows a veto.
+1. **Selection:** the House elects.
+   - The Senate may veto the House's choice by a **two-thirds** vote, within **10 days** of
+     the House vote. If it doesn't act in that time, the choice takes office.
+   - A vetoed person may not be elected again for the rest of that Congress. The outgoing or
+     acting Chief Administrator stays in office until a choice survives.
+   - The same veto applies to successors chosen by a no-confidence vote and to elections after
+     a vacancy.
 2. **Qualifications:** the Chief Administrator need not be a member of Congress, and may hold
    no other office while serving. Eligibility matches the President's: age 35,
    natural-born citizen, 14 years' residence.
