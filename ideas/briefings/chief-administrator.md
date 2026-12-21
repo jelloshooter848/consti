@@ -1,6 +1,6 @@
 # The Chief Administrator
 
-**Status:** 🟡 mostly decided (December 21, 2026); removal is still open.
+**Status:** 🟢 mostly decided (December 21, 2026). Details of the Senate veto are still open.
 
 ## Decisions so far (December 21, 2026)
 
@@ -11,7 +11,18 @@
    no other office while serving. Eligibility matches the President's: age 35,
    natural-born citizen, 14 years' residence.
 3. **Term:** elected anew by each new Congress, every two years.
-4. **Removal:** *open*, see section 4.
+4. **Removal (decided December 21, 2026): two paths.**
+   - **Constructive no-confidence**, for an administration that is failing or has lost
+     Congress's support. A House majority removes the Chief Administrator only by electing a
+     named successor in the same vote. The successor takes office at once, subject to the
+     Senate's supermajority veto.
+   - **Impeachment**, for misconduct. The House impeaches and two-thirds of the Senate
+     convicts; the Senate may also bar the person from future office. The resulting vacancy
+     follows decision 6: the deputy acts, and the House elects a successor within 30 days.
+   - *Still open:*
+     - an optional rule that a deputy under impeachment, or named in the same charges, may
+       not act, with the next department head in a pre-set order serving instead;
+     - limits on repeated no-confidence votes.
 5. **Relations with the President:** the two are equal in rank, and neither can appoint,
    dismiss or direct the other. They work together only through the executive council. The
    President keeps the veto. The Chief Administrator proposes the whole budget. Disputes over

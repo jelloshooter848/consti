@@ -48,7 +48,10 @@ Keeps foreign recognition, treaties, receiving ambassadors, and ceremonial dutie
 - equal in rank to the President, with neither directing the other;
 - the deputy and vacancy rules, and the limits on the office, are settled.
 
-Removal is still open. See the [Chief Administrator briefing](briefings/chief-administrator.md).
+- removal has two paths: constructive no-confidence (EXE-9), and impeachment followed by the
+  vacancy rule.
+
+Still open: the details of the Senate veto. See the [Chief Administrator briefing](briefings/chief-administrator.md).
 
 Not to be called "Prime Minister." The working name is **Chief Administrator of the United
 States**.
@@ -150,7 +153,7 @@ courts. The President cannot rewrite or veto rules.
 - **Would change:** II.2.1.
 - **Depends on:** which executive office holds the pardon.
 
-### EXE-9 ⚪ A constructive vote of no confidence for the Chief Administrator
+### EXE-9 🟢✔ Decided: a constructive vote of no confidence for the Chief Administrator, plus impeachment for misconduct
 
 Congress may remove the Chief Administrator only by electing a successor in the same vote
 (Germany, Article 67). The alternative is the Swiss model: a fixed term with no confidence
