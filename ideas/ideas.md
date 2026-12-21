@@ -200,6 +200,20 @@ are checked by impeachment, the budget and the courts.
 - **The article should cover:** how each officer is chosen, terms, removal, protected funding
   (a guaranteed minimum budget, so Congress can't starve them), staff protections, and the
   ban on anyone directing their individual decisions.
+- **Drafting note: why "independent officers" and not "a fourth branch"** (discussed December
+  21, 2026). In everyday terms the two are close: the offices sit outside the three branches.
+  The legal difference lies in the kind of power granted:
+  - Each existing branch receives a *general* power ("All legislative Powers," "The
+    executive Power," "The judicial Power"). Courts infer unstated powers and privileges from
+    those words: executive privilege, immunities, inherent judicial power such as contempt.
+  - Independent officers should receive only **listed powers** ("The Auditor-in-Chief shall
+    have power to …"), with no general vesting clause. They then can't claim implied powers,
+    privileges or co-equal status, and they remain checked by the branches through
+    impeachment, the budget and the courts, without a general power to check back.
+  - What they hold are slices carved from existing powers: prosecution is executive power;
+    auditing is a legislative oversight function today (the GAO serves Congress). They don't
+    get a new kind of power. Venezuela's 1999 constitution did the opposite: its "Citizen
+    Power" exercises "moral power," a general mandate that proved easy to bend.
 - **Would change:** a new article. The new executive article must not vest all executive power
   in the President alone, or courts will read prosecution as presidential (*Trump v. United
   States*, 2024).
