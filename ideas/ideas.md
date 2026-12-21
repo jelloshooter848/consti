@@ -40,6 +40,8 @@ Keeps foreign recognition, treaties, receiving ambassadors, and ceremonial dutie
 
 ### EXE-3 🟢 A second executive officer, elected by Congress, who runs the government
 
+Under discussion: see the [Chief Administrator briefing](briefings/chief-administrator.md).
+
 Not to be called "Prime Minister." The working name is **Chief Administrator of the United
 States**.
 
