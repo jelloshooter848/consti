@@ -200,9 +200,11 @@ duty; its office is in the separate article for independent officers (EXE-14).
     through referral to the courts.
   - What else the council decides, and a name for it.
 
-### EXE-14 🟢✔ A separate article for independent officers: the Attorney General and the Auditor-in-Chief
+### EXE-14 🟡 A separate article for independent officers: the Attorney General and the Auditor-in-Chief
 
-Decided December 20, 2026. A new article of the Constitution establishes both offices as
+**Reopened December 21, 2026** by the People's Branch idea (PPL-1): the Auditor may move into
+a branch of its own. If it does, this article would hold only the Attorney General, or the
+Attorney General would move too. Decided December 20, 2026. A new article of the Constitution establishes both offices as
 independent of the legislative, executive and judicial branches. It is not a fourth branch:
 each office holds only its listed powers and answers to the Constitution and the law. Both
 are checked by impeachment, the budget and the courts.
@@ -243,7 +245,73 @@ suspend Congress, elections or the courts.
 
 ---
 
-## 2. The Auditor-in-Chief (independent oversight)
+## 2. The People's Branch and the Auditor-in-Chief
+
+### PPL-1 🟢 A fourth branch, the "People's Branch" (working name), representing the public at large
+
+Raised December 21, 2026. The Auditor-in-Chief would become part of a branch of its own
+rather than an independent officer (this reopens EXE-14), and the branch would also hold a
+lottery-chosen assembly (PPL-2). The other three branches represent the public through
+parties, States and districts; this branch represents it directly, by national election (the
+Auditor) and by random selection (the assembly).
+
+- **The design question EXE-14 raised still applies.** A branch normally receives a general
+  grant of power ("The [x] Power shall be vested in …"), from which courts infer implied powers
+  and privileges. Options:
+  - a true branch with a general vesting clause, which is the strongest and least predictable;
+  - a branch in name, with its own article, but only listed powers, which keeps the earlier
+    safeguard while giving it standing as a branch.
+
+  Recommended: the second.
+- **Warning case:** Venezuela's "Citizen Power" (1999) shows how a branch with a vague mandate
+  is captured when the President and the legislature control who staffs it. Both of this
+  branch's parts are chosen without the other branches: by national vote and by lottery.
+  That is the main defence.
+- **Open:**
+  - Does the Attorney General join this branch, stay in a separate article, or go elsewhere?
+  - Does the Auditor keep its seat on the executive council (EXE-13)? Leaving it would also
+    settle the recusal question (Auditor briefing §7).
+  - How the Auditor and the assembly relate: for example, the Auditor investigates and
+    reports; the assembly receives the reports and acts within its listed powers.
+
+### PPL-2 🟡 A People's Assembly chosen by lottery (sortition)
+
+Raised December 21, 2026. Source:
+[Spectacles, "The Ancient Invention That Solves Corruption"](../reference/08-modern-commentary/spectacles-sortition-2026.md).
+
+- **Background:**
+  - **Athens:** its Council of 500 was drawn by lot each year, 50 from each of the ten tribes.
+    A citizen could serve at most twice in a lifetime. Large lottery-chosen juries decided
+    cases. Officials faced a screening before taking office (*dokimasia*) and an audit of
+    their conduct and accounts after it (*euthuna*).
+  - **Modern citizens' assemblies:** Ireland's (abortion, same-sex marriage, then binding
+    referendums) and France's Citizens' Convention for Climate (2019–20, whose proposals
+    were largely watered down by the government). These bodies are advisory today, and none
+    exists at national scale with constitutional power.
+- **Design questions:**
+  1. **Size:** a few hundred, enough to be a fair sample of the country (Athens used 500).
+  2. **Term and rotation:** one or two years, staggered so members overlap; a lifetime limit
+     on service.
+  3. **Selection:** a stratified lottery (by State, age, sex, region and so on) so the body
+     looks like the country; whether service is compulsory, and how members are paid and
+     protected in their jobs.
+  4. **Powers.** This is the main decision. Options from weakest to strongest:
+     - advisory: it studies questions and reports;
+     - agenda-setting: it can force Congress to vote on a proposal, or send one to a national
+       referendum (the Irish model, made binding);
+     - deciding questions where elected officials have a **conflict of interest**: their own
+       pay, ethics rules, district lines (HSE-3), election rules, term limits;
+     - review: acting on the Auditor's sunset reviews (AUD-2b), or a veto over some
+       categories of law;
+     - proposing constitutional amendments (Article V).
+  5. **Safeguards:** who sets its agenda and hires its staff (staff can quietly steer a
+     lottery body); expert testimony from all sides; a screening like the *dokimasia*;
+     protection against bribery and pressure on members.
+- **Recommended first cut (for discussion):** conflict-of-interest questions plus
+  agenda-setting. That gives the assembly real work that elected bodies handle badly, without
+  making it a rival legislature.
+
+### The Auditor-in-Chief
 
 ### AUD-1 🟢✔ A separate, popularly elected Auditor-in-Chief
 
