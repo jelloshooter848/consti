@@ -346,9 +346,11 @@ their duties. You arrived at popular election because any branch that appoints t
     judges;
   - the Auditor is reviewed by outside peer review, congressional hearings (which can't
     direct its work), the Attorney General for crimes, and impeachment.
-- **Decided:** no funding floor (no other branch has one); the GAO stays with Congress.
-- **Open:** an unaltered budget request and a bar on targeted cuts, possibly for every
-  branch; staff protections; recusal on the council.
+- **Decided:** no funding floor (no other branch has one); the GAO stays with Congress;
+  budget protections (an unaltered request, no targeted cuts) are left to statute, for every
+  branch alike, and are not written into the Constitution.
+- **Open:** staff protections; the Inspectors General moving under the Auditor; recusal on
+  the council.
 
 ### AUD-2 Proposed powers of the Auditor-in-Chief
 
