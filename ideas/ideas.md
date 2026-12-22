@@ -275,7 +275,14 @@ Auditor) and by random selection (the assembly).
         apart from the Auditor (for example by the Supreme Court, by the Assembly, or by
         election).
 
-      Recommended: A+.
+      Recommended: A+. **Chosen (user, December 22, 2026): B.** The branch has an
+      investigative office headed by the Auditor-in-Chief and a prosecution office with its
+      own head (working name "Prosecutor-in-Chief," to avoid confusion with the Attorney
+      General). Open:
+      - how its head is chosen, apart from the Auditor;
+      - its jurisdiction: crimes by public officials, and those who act with them;
+      - how it divides cases with the Attorney General;
+      - whether the A+ fallback still applies if the Prosecutor-in-Chief declines a case.
     - narrowing the Assembly's agenda-setting to integrity matters;
     - ~~the Assembly as a grand jury for charges against high officials~~ 🔴 dropped (user,
       December 22, 2026): it would take the Assembly away from its own work. Charges go
