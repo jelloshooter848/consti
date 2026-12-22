@@ -155,6 +155,14 @@ Options:
 
 ### Q17. ✔ Decided: Which branch holds the Attorney General and the Auditor?
 
+**Revised December 22, 2026:**
+- the Auditor goes to a fourth branch (PPL-1);
+- the Attorney General goes to the executive, under the Chief Administrator, with the rule
+  that no elected official directs individual cases (EXE-5);
+- crimes by officials go to the fourth branch's Prosecutor-in-Chief.
+
+The December 20 answer below is superseded.
+
 **Answer (December 20, 2026):** a separate article of independent officers covers both. It
 is not a fourth branch; it is independent of the legislative, executive and judicial
 branches. The Auditor keeps its seat on the executive council as a specific duty, not as an

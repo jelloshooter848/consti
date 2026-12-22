@@ -1,7 +1,13 @@
 # How would an independent Justice work?
 
-**Status:** 🟡 under discussion. The principle is decided: Justice is independent of both
-the President and the Chief Administrator. The design isn't.
+**Status:** ↪️ superseded (December 22, 2026). The Attorney General returns to the
+executive under the Chief Administrator, keeping the rule that no elected official directs
+individual cases. Crimes by public officials go to the fourth branch's Prosecutor-in-Chief.
+See EXE-5 and PPL-1. The analysis below is kept as the record. The case-level rule (its
+decision 2) and the selection discussion may still be useful for the Prosecutor-in-Chief.
+
+*Earlier status:* the principle was decided: Justice is independent of both the President and
+the Chief Administrator. The design wasn't.
 Related: EXE-5 and EXE-12 in [`ideas.md`](../ideas.md), and the [Q1 briefing](q1-departments.md).
 
 ## The starting point

@@ -110,13 +110,14 @@ every department and agency created by statute.
   [Q1 briefing](briefings/q1-departments.md).
 - **Would change:** II.1.1, II.2.1, II.2.2, plus a new list of constitutional departments.
 - **Decided (December 20, 2026):** the minimal list, defined by function: foreign
-  relations, the armed forces, foreign intelligence. Justice is independent of both
-  executives (EXE-5).
+  relations, the armed forces, foreign intelligence. ~~Justice is independent of both
+  executives (EXE-5).~~ Since December 22, Justice falls under the Chief Administrator, with
+  the case-level rule (EXE-5).
 - **Open:**
   - A rule against drift between the two sides.
   - How much Congress may reorganize the named departments by law.
 
-### EXE-5 🟢 An independent Justice; no elected official directs individual investigations or prosecutions
+### EXE-5 🟢✔ No elected official directs individual investigations or prosecutions; the Attorney General serves under the Chief Administrator
 
 Neither Congress nor either executive may order a specific investigation, prosecution, or
 enforcement action to open or close. The Attorney General can be removed only for cause.
@@ -126,7 +127,19 @@ enforcement action to open or close. The Attorney General can be removed only fo
 - **Would change:** a new clause, probably in Article II.
 - **Decided in principle (December 20, 2026):** Justice is independent of both executives.
   How to design it is in the [Justice briefing](briefings/justice-independence.md).
-- **Reopened (December 22, 2026).** The user's reason for an independent Attorney General
+- **Decided (December 22, 2026):**
+  - The Attorney General and the Department of Justice return to the executive branch, under
+    the **Chief Administrator** (consistent with EXE-12).
+  - **The case-level rule stays and is written explicitly:** no elected official, the
+    Chief Administrator included, may order a specific investigation or prosecution opened
+    or closed. The Chief Administrator appoints the Attorney General and sets enforcement
+    priorities. Whether the Attorney General is removable only for cause is open.
+  - Crimes by public officials go to the fourth branch's Prosecutor-in-Chief (PPL-1).
+  - This supersedes "Justice is independent of both executives" (December 20) and the
+    separate article (EXE-14).
+  - Still open: widening the Prosecutor-in-Chief's jurisdiction to candidates and former
+    officials.
+- **Background (December 22, 2026).** The user's reason for an independent Attorney General
   was the conflict of investigating the executive. With the fourth branch's
   Prosecutor-in-Chief handling crimes by officials (PPL-1), the user proposes returning the
   Attorney General to the executive branch. Points raised in discussion:
@@ -210,15 +223,19 @@ duty; its office is in the separate article for independent officers (EXE-14).
 - **This supersedes the stale grouping in EXE-6.** That grouping had the Chief Justice in
   place of the Auditor.
 - **Open:**
-  - **Is the Attorney General a member?** Recommended: no. The Attorney General is meant to be
-    independent of the elected executives, and a council seat would draw the office into
-    political bargaining.
+  - ~~Is the Attorney General a member?~~ Resolved December 22, 2026: no. The Attorney
+    General now serves under the Chief Administrator (EXE-5).
   - **The Auditor as both watchdog and council member.** The Auditor oversees the other two,
     which is a tension. One fix: the Auditor investigates the council's own decisions only
     through referral to the courts.
   - What else the council decides, and a name for it.
 
-### EXE-14 🟡 A separate article for independent officers: the Attorney General and the Auditor-in-Chief
+### EXE-14 ↪️ A separate article for independent officers: the Attorney General and the Auditor-in-Chief
+
+**Superseded December 22, 2026.** The Auditor moves to the fourth branch (PPL-1), and the
+Attorney General returns to the executive under the Chief Administrator (EXE-5), so the
+article has no members left. The drafting note below on listed powers still applies to the
+fourth branch.
 
 **Reopened December 21, 2026** by the People's Branch idea (PPL-1): the Auditor may move into
 a branch of its own. If it does, this article would hold only the Attorney General, or the
@@ -321,8 +338,8 @@ Auditor) and by random selection (the assembly).
   is captured when the President and the legislature control who staffs it. Both of this
   branch's parts are chosen without the other branches: by national vote and by lottery.
   That is the main defence.
-- **The Attorney General does not join this branch** (user, December 21, 2026). Where it
-  goes instead is open: a separate article of its own (EXE-14), or elsewhere.
+- **The Attorney General does not join this branch** (user, December 21, 2026). It returns to
+  the executive under the Chief Administrator (EXE-5, December 22).
 - **The Auditor keeps its council seat** (EXE-13) for now. The council already crosses lines:
   the President and the Chief Administrator are independent of each other, though both are
   in the executive branch.
