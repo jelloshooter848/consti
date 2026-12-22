@@ -8,6 +8,7 @@ library holds outside material; this folder holds **our** positions.
 |---|---|
 | [`ideas.md`](ideas.md) | The register: every concrete idea, with its status, where it came from, and the clauses it would change |
 | [`open-questions.md`](open-questions.md) | Decisions still to make, in rough priority order, plus conflicts between ideas |
+| [`briefings/`](briefings/) | One briefing per topic: options, recommendations and the decisions recorded so far (for example the Chief Administrator, the Auditor-in-Chief and the People's Assembly) |
 | [`sources/`](sources/) | Earlier working material, kept as supplied |
 
 ## How an idea moves

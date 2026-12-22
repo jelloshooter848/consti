@@ -282,6 +282,8 @@ Auditor) and by random selection (the assembly).
 the agenda, and decide conflict-of-interest questions. Review and proposing amendments
 (options 4 and 5) are not included. Size, term, selection and safeguards are open.
 
+Under discussion: see the [People's Assembly briefing](briefings/peoples-assembly.md).
+
 Raised December 21, 2026. Source:
 [Spectacles, "The Ancient Invention That Solves Corruption"](../reference/08-modern-commentary/spectacles-sortition-2026.md).
 
