@@ -263,8 +263,19 @@ Auditor) and by random selection (the assembly).
   enable the government to control the governed; and in the next place oblige it to control
   itself."
   - **Implications raised in discussion, not decided:**
-    - a prosecutor for public officials' crimes inside this branch, with the Attorney General
-      keeping ordinary crime;
+    - **Decided (user, December 22, 2026): investigation and prosecution sit in separate
+      offices.** Open: who prosecutes. Options:
+      - **A.** The Attorney General, already independent under EXE-5, prosecutes cases the
+        Auditor and the Inspectors General refer, bound by the referral-response duty
+        (AUD-2j).
+      - **A+.** Option A, plus: if the Attorney General declines a referral, the Auditor may
+        ask a court to appoint a special prosecutor for that case. This is the old independent
+        counsel mechanism (1978–99), written into the Constitution.
+      - **B.** A new public-integrity prosecutor inside the fourth branch, with a head chosen
+        apart from the Auditor (for example by the Supreme Court, by the Assembly, or by
+        election).
+
+      Recommended: A+.
     - narrowing the Assembly's agenda-setting to integrity matters;
     - ~~the Assembly as a grand jury for charges against high officials~~ 🔴 dropped (user,
       December 22, 2026): it would take the Assembly away from its own work. Charges go
