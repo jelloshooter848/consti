@@ -266,7 +266,10 @@ Auditor) and by random selection (the assembly).
     - a prosecutor for public officials' crimes inside this branch, with the Attorney General
       keeping ordinary crime;
     - narrowing the Assembly's agenda-setting to integrity matters;
-    - the Assembly as a grand jury for charges against high officials;
+    - ~~the Assembly as a grand jury for charges against high officials~~ 🔴 dropped (user,
+      December 22, 2026): it would take the Assembly away from its own work. Charges go
+      through ordinary grand juries, as the Fifth Amendment already requires for federal
+      felonies;
     - moving the President's watchdog role (EXE-7) here;
     - a name to match, such as "Accountability" or "Integrity" branch.
 
