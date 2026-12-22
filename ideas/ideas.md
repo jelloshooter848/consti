@@ -112,7 +112,7 @@ every department and agency created by statute.
 - **Decided (December 20, 2026):** the minimal list, defined by function: foreign
   relations, the armed forces, foreign intelligence. Justice is independent of both
   executives (EXE-5).
-- **Open:
+- **Open:**
   - A rule against drift between the two sides.
   - How much Congress may reorganize the named departments by law.
 
@@ -126,6 +126,24 @@ enforcement action to open or close. The Attorney General can be removed only fo
 - **Would change:** a new clause, probably in Article II.
 - **Decided in principle (December 20, 2026):** Justice is independent of both executives.
   How to design it is in the [Justice briefing](briefings/justice-independence.md).
+- **Reopened (December 22, 2026).** The user's reason for an independent Attorney General
+  was the conflict of investigating the executive. With the fourth branch's
+  Prosecutor-in-Chief handling crimes by officials (PPL-1), the user proposes returning the
+  Attorney General to the executive branch. Points raised in discussion:
+  - **Which executive:** the Department of Justice is created by statute, so under EXE-12 it
+    would fall to the Chief Administrator unless Justice is added to the President's list.
+  - **Conflicts that remain:** an executive could still direct prosecutions of private
+    critics, rival candidates or donors, or drop cases against allies who hold no office. The
+    fourth branch doesn't reach those, because they aren't officials.
+  - **Possible remedies:**
+    - keep this idea's case-level rule (no elected official directs an individual case)
+      even with Justice inside the executive. After *Trump v. United States* (2024), this
+      needs explicit text;
+    - widen the Prosecutor-in-Chief's jurisdiction to candidates for federal office and to
+      former officials, for conduct in office.
+  - **If adopted,** the separate article for independent officers (EXE-14) has no members
+    left, and the Justice briefing's selection question (who nominates the Attorney
+    General) falls away.
 
 ### EXE-6 ↪️ A collective name for the executive offices (see EXE-13)
 
