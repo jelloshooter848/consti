@@ -255,6 +255,21 @@ lottery-chosen assembly (PPL-2). The other three branches represent the public t
 parties, States and districts; this branch represents it directly, by national election (the
 Auditor) and by random selection (the assembly).
 
+- **Framing under discussion (December 22, 2026).** The legislative and executive branches
+  face outward and govern the public. Only the judiciary exists purely to constrain the
+  government, and it is passive: it can act only on cases someone else brings. The fourth
+  branch would be its active counterpart, investigating and prosecuting with the sole purpose
+  of constraining the government. The source is Federalist 51 (Madison): "you must first
+  enable the government to control the governed; and in the next place oblige it to control
+  itself."
+  - **Implications raised in discussion, not decided:**
+    - a prosecutor for public officials' crimes inside this branch, with the Attorney General
+      keeping ordinary crime;
+    - narrowing the Assembly's agenda-setting to integrity matters;
+    - the Assembly as a grand jury for charges against high officials;
+    - moving the President's watchdog role (EXE-7) here;
+    - a name to match, such as "Accountability" or "Integrity" branch.
+
 - **The design question EXE-14 raised still applies.** A branch normally receives a general
   grant of power ("The [x] Power shall be vested in …"), from which courts infer implied powers
   and privileges. Options:
